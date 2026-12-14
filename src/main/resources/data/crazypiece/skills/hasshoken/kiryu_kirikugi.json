@@ -1,0 +1,37 @@
+{
+  "name": "Kiryu Kirikugi",
+  "desc": "A Hasshoken secret technique that ends in a shockwave slicing along the ground. Knocks airborne targets down and breaks the target's guard. Requires Busoshoku Haki: Internal Destruction.",
+  "subDesc": "\u00a7aHEAD DRILL\u00a7r leaps, spins and drives the head into the target",
+  "icon": "kiryu_kirikugi",
+  "category": "hasshoken",
+  "effect": "special_attack",
+  "position": {
+    "x": 600.0,
+    "y": 900.0
+  },
+  "prerequisites": [
+    "ogi_focus"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "10-22"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "brawler",
+      "costs": {
+        "martial": 12
+      }
+    },
+    {
+      "needed_class": "blackleg",
+      "costs": {}
+    }
+  ]
+}

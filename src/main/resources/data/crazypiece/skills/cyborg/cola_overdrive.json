@@ -1,0 +1,33 @@
+{
+  "name": "Cola Overdrive",
+  "desc": "The user absorbs cola from their reserves to boost their physical abilities.",
+  "icon": "cola_overdrive",
+  "category": "cyborg",
+  "effect": "buff",
+  "position": {
+    "x": 740.0,
+    "y": 340.0
+  },
+  "prerequisites": [
+    "fresh_fire"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "5 - 20 Seconds"
+    },
+    {
+      "label": "Durata",
+      "value": "15 Seconds"
+    },
+    {
+      "label": "Cola",
+      "value": "50"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "cyborg"
+    }
+  ]
+}

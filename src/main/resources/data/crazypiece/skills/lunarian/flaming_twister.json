@@ -1,0 +1,37 @@
+{
+  "name": "Flaming Twister",
+  "desc": "The user generates a small pillar of flame around themselves, inflicting fire and slight dizzy",
+  "icon": "flaming_twister",
+  "category": "lunarian",
+  "effect": "special_attack",
+  "position": {
+    "x": 500.0,
+    "y": 400.0
+  },
+  "prerequisites": [
+    "andon"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "5-10 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "5 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "2.8"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "lunarian",
+      "min_doriki": 5500,
+      "costs": {
+        "martial": 7
+      }
+    }
+  ]
+}

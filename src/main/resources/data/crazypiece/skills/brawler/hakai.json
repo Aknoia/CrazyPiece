@@ -1,0 +1,35 @@
+{
+  "name": "Hakai Ho",
+  "desc": "The user punches with enough force to create a small explosion damaging all nearby enemies.",
+  "icon": "hakai_ho",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 655.0,
+    "y": 270.0
+  },
+  "prerequisites": [
+    "genkotsu"
+  ],
+  "stats": [
+    {
+      "label": "Damage",
+      "value": "8 pugno + 4 area"
+    },
+    {
+      "label": "Range",
+      "value": "2 Blocks"
+    },
+    {
+      "label": "CD",
+      "value": "12 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

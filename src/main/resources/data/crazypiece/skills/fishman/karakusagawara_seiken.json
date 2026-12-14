@@ -1,0 +1,47 @@
+{
+  "name": "Karakusagawara Seiken",
+  "desc": "The user punches the air, which sends a shockwave through water vapor in the air",
+  "icon": "karakusagawara_seiken",
+  "category": "fishman",
+  "effect": "special_attack",
+  "position": {
+    "x": 650.0,
+    "y": 440.0
+  },
+  "prerequisites": [
+    "samehada_shotei"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 s"
+    },
+    {
+      "label": "Carica",
+      "value": "2 s"
+    },
+    {
+      "label": "Damage",
+      "value": "8 · ×2,5 in acqua"
+    },
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "fishman",
+      "min_doriki": 7500,
+      "costs": {
+        "martial": 10
+      }
+    },
+    {
+      "min_doriki": 7500,
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

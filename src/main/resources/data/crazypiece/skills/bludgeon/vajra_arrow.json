@@ -1,0 +1,36 @@
+{
+  "name": "Vajra Arrow",
+  "desc": "The user fires a long-range projectile-like shockwave at their opponent.",
+  "icon": "vajra_arrow",
+  "category": "bludgeon",
+  "effect": "special_attack",
+  "position": {
+    "x": 500.0,
+    "y": 320.0
+  },
+  "prerequisites": [
+    "whirling_mace"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Charge",
+      "value": "2 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "30"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bludgeon",
+      "costs": {
+        "weapon_mastery": 5
+      }
+    }
+  ]
+}

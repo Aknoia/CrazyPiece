@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:buggy",
+      "required": false
+    },
+    {
+      "id": "minepiece:buggy",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:buggy",
+      "required": false
+    }
+  ]
+}

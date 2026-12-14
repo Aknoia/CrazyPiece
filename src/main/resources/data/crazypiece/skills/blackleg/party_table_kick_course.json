@@ -1,0 +1,35 @@
+{
+  "name": "Party Table Kick Course",
+  "desc": "The user does a hand stand on the ground, legs spread out spinning and dealing damage to all nearby enemies",
+  "icon": "party_table_kick_course",
+  "category": "blackleg",
+  "effect": "special_attack",
+  "position": {
+    "x": 630.0,
+    "y": 220.0
+  },
+  "prerequisites": [
+    "antimanner_kick_course"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "12 s"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    },
+    {
+      "label": "Range",
+      "value": "2,5 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 10
+      }
+    }
+  ]
+}

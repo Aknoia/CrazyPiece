@@ -1,0 +1,28 @@
+{
+  "name": "Double Shots",
+  "desc": "The user fires two shots at a time, consuming bullets. (Bullets are consumed 30% of the time!).",
+  "icon": "double_shots",
+  "category": "twinbarrel",
+  "effect": "buff",
+  "position": {
+    "x": 300.0,
+    "y": 380.0
+  },
+  "prerequisites": [
+    "back_flip"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "6 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "twinbarrel",
+      "costs": {
+        "accuracy": 2
+      }
+    }
+  ]
+}

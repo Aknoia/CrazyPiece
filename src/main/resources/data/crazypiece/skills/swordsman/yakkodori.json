@@ -1,0 +1,32 @@
+{
+  "name": "Yakkodori",
+  "desc": "Launches a crescent moon-shaped slash, which destroys everything in its path",
+  "icon": "yakkodori",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 270.0,
+    "y": 340.0
+  },
+  "prerequisites": [
+    "shi_shishi_sonson"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 s"
+    },
+    {
+      "label": "Damage",
+      "value": "6 + 2 area"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "accuracy": 5,
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "a01/duel_luffy": {
+    "x": 1.5,
+    "y": 16.5
+  },
+  "a02/daily": {
+    "dependencies": [
+      "a02/kuroship"
+    ]
+  },
+  "a02/duel_sanji": {
+    "x": 2,
+    "y": 10.5
+  },
+  "a02/duel_yosaku": {
+    "x": 2,
+    "y": 13
+  },
+  "a02/duel_zoro": {
+    "x": 2,
+    "y": 4.5
+  },
+  "a02/kuroship": {
+    "dependencies": [
+      "a01/buggy"
+    ]
+  },
+  "a02/momoo": {
+    "x": 2,
+    "y": 12
+  },
+  "a03/daily": {
+    "dependencies": [
+      "a03/logue"
+    ]
+  },
+  "a03/duel_chopper": {
+    "x": 1.5,
+    "y": 9
+  },
+  "a03/logue": {
+    "dependencies": [
+      "a02/arlong"
+    ]
+  },
+  "a03/mr13": {
+    "y": 3
+  },
+  "a03/smoker": {
+    "x": -1.5,
+    "y": 1.5
+  },
+  "a04/daily": {
+    "dependencies": [
+      "a04/desert"
+    ]
+  },
+  "a04/desert": {
+    "dependencies": [
+      "a03/wapol"
+    ]
+  },
+  "a04/duel_ace": {
+    "x": 1.5,
+    "y": 1.5
+  },
+  "a05/bellamy": {
+    "dependencies": [
+      "a04/mr0"
+    ]
+  },
+  "a05/burgess": {
+    "y": -1
+  },
+  "a05/daily": {
+    "dependencies": [
+      "a05/bellamy"
+    ]
+  },
+  "a05/kalgara": {
+    "y": 1.5
+  },
+  "a05/teach": {
+    "x": 1.5,
+    "y": -1
+  },
+  "a06/arm1": {
+    "y": 4.5
+  },
+  "a06/daily": {
+    "dependencies": [
+      "a06/foxy"
+    ]
+  },
+  "a06/duel_crew": {
+    "x": 1.5,
+    "y": 6
+  },
+  "a06/foxy": {
+    "dependencies": [
+      "a05/enel"
+    ]
+  },
+  "a07/daily": {
+    "dependencies": [
+      "a07/perona"
+    ]
+  },
+  "a07/duel_brook": {
+    "x": 1.5,
+    "y": 3
+  },
+  "a07/perona": {
+    "dependencies": [
+      "a06/lucci"
+    ]
+  },
+  "a08/charlos": {
+    "x": 1.5
+  },
+  "a08/daily": {
+    "dependencies": [
+      "a08/nova1"
+    ]
+  },
+  "a08/duel_law": {
+    "x": 4.5,
+    "y": -1
+  },
+  "a08/duel_rayleigh": {
+    "x": 1.5,
+    "y": 4.5
+  },
+  "a08/heart": {
+    "y": -1,
+    "dependencies": [
+      "a08/nova2"
+    ]
+  },
+  "a08/kizaru": {
+    "x": 1.5,
+    "y": 3
+  },
+  "a08/nova1": {
+    "dependencies": [
+      "a07/moria"
+    ]
+  },
+  "a08/nova2": {
+    "y": -1,
+    "dependencies": [
+      "a08/nova1"
+    ]
+  },
+  "a09/daily": {
+    "dependencies": [
+      "a09/hancock"
+    ]
+  },
+  "a09/duel_bonclay": {
+    "x": 1.5,
+    "y": 3
+  },
+  "a09/duel_gloriosa": {
+    "x": 1.5
+  },
+  "a09/duel_jinbe": {
+    "x": 1.5,
+    "y": 4.5
+  },
+  "a09/hancock": {
+    "dependencies": [
+      "a08/sentomaru"
+    ]
+  },
+  "a09/mr1": {
+    "y": 6
+  },
+  "a10/ace": {
+    "y": 3.5
+  },
+  "a10/blackbeard": {
+    "y": 3
+  },
+  "a10/daily": {
+    "dependencies": [
+      "a10/mf"
+    ]
+  },
+  "a10/duel_coby": {
+    "x": 1.5
+  },
+  "a10/duel_mihawk": {
+    "x": 3,
+    "y": 4.5
+  },
+  "a10/garp": {
+    "y": 6
+  },
+  "a10/mf": {
+    "dependencies": [
+      "a09/shiryu"
+    ]
+  },
+  "a10/thatch": {
+    "x": 4
+  },
+  "a10/vice2": {
+    "x": -1.5,
+    "y": 1.5
+  },
+  "a10/wb": {
+    "x": 2.5,
+    "y": -1
+  },
+  "a10/wb_cmd": {
+    "x": 2.5,
+    "y": 0
+  },
+  "a10/wb_cmd2": {
+    "x": 4,
+    "y": -1
+  },
+  "a11/daily": {
+    "dependencies": [
+      "a11/twoyears"
+    ]
+  },
+  "a11/duel_crew": {
+    "x": 2,
+    "dependencies": [
+      "1452D8348653233F"
+    ]
+  },
+  "a11/duel_kinemon": {
+    "x": 3,
+    "y": 5
+  },
+  "a11/duel_law": {
+    "x": 3,
+    "y": 6
+  },
+  "a11/duel_nami": {
+    "x": 2,
+    "y": 1,
+    "dependencies": [
+      "1452D8348653233F"
+    ]
+  },
+  "a11/pacifista": {
+    "dependencies": [
+      "1452D8348653233F"
+    ]
+  },
+  "a11/twoyears": {
+    "y": -1.5,
+    "dependencies": [
+      "a10/garp",
+      "a10/admiral"
+    ]
+  },
+  "a12/colosseum2": {
+    "x": 3,
+    "y": 2
+  },
+  "a12/daily": {
+    "dependencies": [
+      "a12/dress"
+    ]
+  },
+  "a12/dress": {
+    "dependencies": [
+      "a11/vergo"
+    ]
+  },
+  "a12/duel_gear4": {
+    "x": 3,
+    "y": 6
+  },
+  "a12/duel_kyros": {
+    "x": 1.5
+  },
+  "a12/duel_sabo": {
+    "x": 3,
+    "y": 4
+  },
+  "a12/duel_sabo2": {
+    "x": 4,
+    "y": 4
+  },
+  "a12/fujitora": {
+    "y": 3
+  },
+  "a13/bigmom": {
+    "x": 1.5,
+    "y": 9
+  },
+  "a13/daily": {
+    "dependencies": [
+      "a13/jack"
+    ]
+  },
+  "a13/duel_mink": {
+    "x": 1.5,
+    "y": 0
+  },
+  "a13/jack": {
+    "dependencies": [
+      "a12/doffy"
+    ]
+  },
+  "a13/snack": {
+    "x": 1.5,
+    "y": 1.5
+  },
+  "a14/daily": {
+    "dependencies": [
+      "a14/wano"
+    ]
+  },
+  "a14/kaido1": {
+    "x": 2.5,
+    "y": 2.5
+  },
+  "a14/killer": {
+    "x": 2.5,
+    "y": 1.5
+  },
+  "a14/nova": {
+    "x": 2.5,
+    "y": 5.5
+  },
+  "a14/oden": {
+    "x": 2.5,
+    "y": -1.5
+  },
+  "a14/ryuma": {
+    "x": 2.5
+  },
+  "a14/scabbards": {
+    "x": 1.5,
+    "y": -1.5
+  },
+  "a14/wano": {
+    "dependencies": [
+      "a13/katakuri"
+    ]
+  },
+  "a14/yamato": {
+    "x": 2.5,
+    "y": 4.5
+  },
+  "a15/cp0": {
+    "y": 1.5
+  },
+  "a15/daily": {
+    "dependencies": [
+      "a15/oni"
+    ]
+  },
+  "a15/duel_crew": {
+    "x": 2.5,
+    "y": 0.5
+  },
+  "a15/duel_law": {
+    "x": 2.5,
+    "y": -0.5
+  },
+  "a15/duel_ryokugyu": {
+    "x": 3.5,
+    "y": 9
+  },
+  "a15/oni": {
+    "dependencies": [
+      "a14/jack"
+    ]
+  },
+  "a15/ryokugyu": {
+    "x": 2,
+    "y": 9
+  },
+  "a16/cp0": {
+    "y": 4
+  },
+  "a16/daily": {
+    "dependencies": [
+      "a16/egg"
+    ]
+  },
+  "a16/duel_crew": {
+    "x": 3,
+    "y": 1
+  },
+  "a16/duel_garp": {
+    "x": 4.5,
+    "y": -1
+  },
+  "a16/egg": {
+    "dependencies": [
+      "a15/kaido"
+    ]
+  },
+  "a16/elders": {
+    "y": 10
+  },
+  "a16/elders_human": {
+    "x": 1.5,
+    "y": 8.5
+  },
+  "a16/fleet": {
+    "y": 5.5
+  },
+  "a16/hachi": {
+    "y": -1
+  },
+  "a16/hachi2": {
+    "x": 4.5,
+    "y": 0
+  },
+  "a16/haki_max": {
+    "x": 0,
+    "y": 1
+  },
+  "a16/kizaru": {
+    "y": 7
+  },
+  "a16/lilith": {
+    "x": 3,
+    "y": 2
+  },
+  "a16/saturn": {
+    "y": 8.5
+  },
+  "a16/seraphim": {
+    "y": 2.5,
+    "dependencies": [
+      "a16/haki_max"
+    ]
+  },
+  "a16/stussy": {
+    "y": 4
+  },
+  "a17/daily": {
+    "dependencies": [
+      "a17/elbaph"
+    ]
+  },
+  "a17/duel_crew": {
+    "x": 4
+  },
+  "a17/elbaph": {
+    "dependencies": [
+      "a16/kizaru",
+      "a16/elders"
+    ]
+  },
+  "a17/gerd": {
+    "x": 2.5
+  },
+  "a17/giants": {
+    "x": 2.5,
+    "y": -1.5
+  },
+  "a17/redhair": {
+    "x": 2.5
+  },
+  "a17/redhair2": {
+    "x": 4,
+    "y": 0
+  },
+  "a17/shamrock": {
+    "x": 2,
+    "y": 4.5
+  },
+  "a17/shanks_god": {
+    "x": 3.5,
+    "y": 4.5
+  },
+  "a18/daily": {
+    "dependencies": [
+      "a18/gv"
+    ]
+  },
+  "a18/gv": {
+    "dependencies": [
+      "a17/nidhogg"
+    ]
+  },
+  "a18/roger_garp": {
+    "y": 1.5
+  },
+  "a19/akainu": {
+    "x": -2.5,
+    "y": 3,
+    "dependencies": [
+      "a19/imu"
+    ]
+  },
+  "a19/crossguild": {
+    "x": -2.5,
+    "y": 4.5,
+    "dependencies": [
+      "a19/imu"
+    ]
+  },
+  "a19/daily": {
+    "dependencies": [
+      "a19/yonko"
+    ]
+  },
+  "a19/legends": {
+    "x": 2.5,
+    "y": 3,
+    "dependencies": [
+      "a19/imu"
+    ]
+  },
+  "a19/nika": {
+    "x": 2.5,
+    "y": 4.5
+  },
+  "a19/redhair": {
+    "x": 2
+  },
+  "a19/yonko": {
+    "dependencies": [
+      "a18/rocks"
+    ]
+  },
+  "_extra": {
+    "cp_06_water_seven": [
+      "{\n\t\t\tdependencies: [\"1857E5BE231FA9D8\"]\n\t\t\tdescription: [\"Found in Water Seven, Sells One Piece Ships\"]\n\t\t\tid: \"5DF932590B8A5AFA\"\n\t\t\ttasks: [{\n\t\t\t\tid: \"1FE16A0F8F50CC47\"\n\t\t\t\ttitle: \"Ship Merchant\"\n\t\t\t\ttype: \"checkmark\"\n\t\t\t}]\n\t\t\tx: 3.0d\n\t\t\ty: 1.5d\n\t\t}"
+    ],
+    "cp_11_isola_uomini_pesce": [
+      "{\n\t\t\tdependencies: [\"7E3990BD03734A92\"]\n\t\t\tid: \"1452D8348653233F\"\n\t\t\ttasks: [{\n\t\t\t\tentity: \"minecraft:ender_dragon\"\n\t\t\t\tid: \"59B0A2054EB057BA\"\n\t\t\t\ttitle: \"Start of The New World\"\n\t\t\t\ttype: \"kill\"\n\t\t\t\tvalue: 1L\n\t\t\t}]\n\t\t\tx: 0.0d\n\t\t\ty: 0.0d\n\t\t}"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Thunder Ball",
+  "desc": "Launch a Thunder Ball from your Clima Tact to use for different Tempos",
+  "subDesc": "§aSHIFT-USE§r: Loads the ball into the clima tact",
+  "icon": "thunder_ball",
+  "category": "weather",
+  "effect": "special_attack",
+  "position": {
+    "x": 260.0,
+    "y": 350.0
+  },
+  "prerequisites": [
+    "weather_cloud"
+  ],
+  "stats": [
+    {
+      "label": "CD ",
+      "value": "1 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 3
+      }
+    }
+  ]
+}

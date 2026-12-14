@@ -1,0 +1,37 @@
+{
+  "name": "X-Calibur",
+  "desc": "The user raises both axes overhead and slams them down, cleaving everything in a cone in front of them and leaving them bleeding. Breaks the target's guard.",
+  "subDesc": "Requires an axe in each hand.",
+  "icon": "x_calibur",
+  "category": "axe",
+  "effect": "special_attack",
+  "position": {
+    "x": 360.0,
+    "y": 70.0
+  },
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Axes Dual-Wield"
+    },
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "14"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "axe",
+      "costs": {}
+    },
+    {
+      "costs": {
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

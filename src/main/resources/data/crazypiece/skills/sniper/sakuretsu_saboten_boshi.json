@@ -1,0 +1,35 @@
+{
+  "name": "Sakuretsu Saboten Boshi",
+  "desc": "The fired projectile explodes and attaches several cacti to the target, dealing damage over time",
+  "icon": "sakuretsu_saboten_boshi",
+  "category": "sniper",
+  "effect": "special_attack",
+  "position": {
+    "x": 120.0,
+    "y": 500.0
+  },
+  "prerequisites": [
+    "kemuri_boshi"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 s"
+    },
+    {
+      "label": "Damage",
+      "value": "6"
+    },
+    {
+      "label": "Saboten Boshi",
+      "value": "Effetto per 6 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "accuracy": 5
+      }
+    }
+  ]
+}

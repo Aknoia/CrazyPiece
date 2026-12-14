@@ -1,0 +1,50 @@
+{
+  "name": "Uchimizu",
+  "desc": "The user hurls big and fast water droplets at the opponent",
+  "icon": "uchimizu",
+  "category": "fishman",
+  "effect": "special_attack",
+  "position": {
+    "x": 270.0,
+    "y": 100.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "4 s"
+    },
+    {
+      "label": "Proiettili",
+      "value": "8"
+    },
+    {
+      "label": "Damage",
+      "value": "2"
+    },
+    {
+      "label": "Damage in acqua",
+      "value": "×2"
+    },
+    {
+      "label": "Range",
+      "value": "1"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "fishman",
+      "min_doriki": 800,
+      "costs": {
+        "martial": 1,
+        "accuracy": 2
+      }
+    },
+    {
+      "min_doriki": 800,
+      "costs": {
+        "martial": 2,
+        "accuracy": 3
+      }
+    }
+  ]
+}

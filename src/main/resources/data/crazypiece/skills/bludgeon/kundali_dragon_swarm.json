@@ -1,0 +1,28 @@
+{
+  "name": "Kundali Dragon Swarm",
+  "desc": "The user lets out a barrage of their blunt weapon, dealing damage to all those that oppose them.",
+  "icon": "kundali_dragon_swarm",
+  "category": "bludgeon",
+  "effect": "special_attack",
+  "position": {
+    "x": 350.0,
+    "y": 120.0
+  },
+  "prerequisites": [
+    "continuous_smashing"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bludgeon",
+      "costs": {
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

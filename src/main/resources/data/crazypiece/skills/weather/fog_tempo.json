@@ -1,0 +1,21 @@
+{
+  "name": "Fog Tempo",
+  "desc": "Creates a thick fog at the user's position, blinding all nearby enemies as well",
+  "icon": "tempo",
+  "category": "weather",
+  "effect": "special_attack",
+  "position": {
+    "x": 730.0,
+    "y": 190.0
+  },
+  "prerequisites": [
+    "weather_cloud"
+  ],
+  "stats": [
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": []
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Okama Dash",
+  "desc": "The user bounds forward in huge ballet leaps, covering ground at incredible speed for a short time.",
+  "icon": "okama_dash",
+  "category": "okama",
+  "effect": "movement",
+  "position": {
+    "x": 650.0,
+    "y": 700.0
+  },
+  "prerequisites": [
+    "mascara_boomerang"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "okama",
+      "costs": {
+        "martial": 5
+      }
+    },
+    {
+      "costs": {
+        "martial": 6
+      }
+    }
+  ]
+}

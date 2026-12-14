@@ -1,0 +1,21 @@
+{
+  "name": "Mirage Tempo",
+  "desc": "Creates several clones of the user",
+  "icon": "tempo",
+  "category": "weather",
+  "effect": "dodge",
+  "position": {
+    "x": 730.0,
+    "y": 555.0
+  },
+  "prerequisites": [
+    "weather_cloud"
+  ],
+  "stats": [
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": []
+}

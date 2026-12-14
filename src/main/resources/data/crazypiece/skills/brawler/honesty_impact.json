@@ -1,0 +1,31 @@
+{
+  "name": "Honesty Impact",
+  "desc": "The user strikes a target with a high volume of internal destruction haki dealing massive internal damage.",
+  "subDesc": "Requires Busoshoku Haki: Internal Destruction.",
+  "icon": "honesty_impact",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 40.0,
+    "y": 115.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "16"
+    }
+  ],
+  "unlock_options": [
+    {
+	  "needed_abilities": ["mineminenomi:busoshoku_haki_internal_destruction"],
+      "needed_class": "brawler",
+      "costs": {
+        "martial": 10
+      }
+    }
+  ]
+}

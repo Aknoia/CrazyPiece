@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:edward_newgate",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:whitebeard",
+      "required": false
+    }
+  ]
+}

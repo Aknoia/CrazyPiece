@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trueprimepiecetwo:nami",
+      "required": false
+    },
+    {
+      "id": "voidcentury:nami",
+      "required": false
+    }
+  ]
+}

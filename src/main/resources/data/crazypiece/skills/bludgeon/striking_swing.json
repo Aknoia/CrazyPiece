@@ -1,0 +1,32 @@
+{
+  "name": "Striking Swing",
+  "desc": "The user's next hit is heavier",
+  "icon": "striking_swing",
+  "category": "bludgeon",
+  "effect": "buff",
+  "position": {
+    "x": 600.0,
+    "y": 420.0
+  },
+  "prerequisites": [
+    "vajra_arrow"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "8 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "16"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bludgeon",
+      "costs": {
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

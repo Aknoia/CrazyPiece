@@ -1,0 +1,35 @@
+{
+  "name": "Jishin Ho",
+  "desc": "Punches the ground to cause a quake that damages everyone around",
+  "icon": "jishin_ho",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 655.0,
+    "y": 440.0
+  },
+  "prerequisites": [
+    "hakai"
+  ],
+  "stats": [
+    {
+      "label": "Damage",
+      "value": "10"
+    },
+    {
+      "label": "Range",
+      "value": "7 Blocks"
+    },
+    {
+      "label": "CD",
+      "value": "15 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 10
+      }
+    }
+  ]
+}

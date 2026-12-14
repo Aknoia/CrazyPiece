@@ -1,0 +1,49 @@
+{
+  "name": "Electrical Tempesta",
+  "desc": "The user releases a charge of energy that deals damage to nearby enemies and knocks them back.",
+  "subDesc": "While %s is active the cooldown of this ability is reduced by %s, the damage is increased by %s and the range of the ability is increased by %s.",
+  "icon": "electrical_tempesta",
+  "category": "electro",
+  "effect": "special_attack",
+  "position": {
+    "x": 600.0,
+    "y": 480.0
+  },
+  "prerequisites": [
+    "electrical_missile"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "8 Seconds"
+    },
+    {
+      "label": "Charge",
+      "value": "1 Second"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "mink",
+      "min_doriki": 3000,
+      "costs": {
+        "martial": 5
+      }
+    },
+    {
+      "needed_race": "mink",
+      "min_doriki": 3000,
+      "costs": {
+        "martial": 8
+      }
+    }
+  ]
+}

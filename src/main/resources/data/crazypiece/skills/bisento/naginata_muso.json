@@ -1,0 +1,47 @@
+{
+  "name": "Naginata Muso",
+  "desc": "The user plants their feet and carves a huge sweep in front of them with their pole-arm, cutting through armor and hurling everyone it catches away.",
+  "subDesc": "Requires a spear or pole-arm.",
+  "icon": "naginata_muso",
+  "category": "bisento",
+  "effect": "special_attack",
+  "position": {
+    "x": 330.0,
+    "y": 400.0
+  },
+  "prerequisites": [
+    "pin_point_barrage",
+    "vaulting"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Lance"
+    },
+    {
+      "label": "Cooldown",
+      "value": "15 s"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    },
+    {
+      "label": "Range",
+      "value": "5"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bisento",
+      "costs": {
+        "weapon_mastery": 5
+      }
+    },
+    {
+      "costs": {
+        "weapon_mastery": 7
+      }
+    }
+  ]
+}

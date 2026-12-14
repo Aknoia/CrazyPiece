@@ -1,0 +1,39 @@
+{
+  "name": "Urabure Swan Butokai",
+  "desc": "The user breaks into a frenzied swan dance, unleashing a barrage of kicks and punches that each hit with their full punch strength plus 3.",
+  "icon": "urabure_swan_butokai",
+  "category": "okama",
+  "effect": "special_attack",
+  "position": {
+    "x": 250.0,
+    "y": 700.0
+  },
+  "prerequisites": [
+    "mascara_boomerang"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "+3"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "okama",
+      "costs": {
+        "accuracy": 2,
+        "martial": 4
+      }
+    },
+    {
+      "costs": {
+        "accuracy": 4,
+        "martial": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Concasse",
+  "desc": "Leaps forward kicking all nearby enemies for moderate damage and knocking them down",
+  "icon": "concasse",
+  "category": "blackleg",
+  "effect": "special_attack",
+  "position": {
+    "x": 200.0,
+    "y": 220.0
+  },
+  "prerequisites": [
+    "antimanner_kick_course"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "15 s"
+    },
+    {
+      "label": "Damage",
+      "value": "6"
+    },
+    {
+      "label": "Range",
+      "value": "1.7 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

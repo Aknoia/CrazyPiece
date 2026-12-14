@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:kaidou",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:kaido",
+      "required": false
+    }
+  ]
+}

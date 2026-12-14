@@ -1,0 +1,48 @@
+{
+  "name": "Vaulting",
+  "desc": "The user plants their pole-arm and vaults high into the air, shaking the ground around them as they take off and again when they land.",
+  "subDesc": "Requires a spear or pole-arm",
+  "icon": "vaulting",
+  "category": "bisento",
+  "effect": "special_attack",
+  "position": {
+    "x": 210.0,
+    "y": 310.0
+  },
+  "prerequisites": [
+    "naginata_jihiniki"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Lance"
+    },
+    {
+      "label": "Cooldown",
+      "value": "12 s"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Range",
+      "value": "3.5 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bisento",
+      "costs": {
+        "weapon_mastery": 3,
+        "martial": 6
+      }
+    },
+    {
+      "costs": {
+        "weapon_mastery": 8,
+        "martial": 5
+      }
+    }
+  ]
+}

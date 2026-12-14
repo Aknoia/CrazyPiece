@@ -1,0 +1,45 @@
+{
+  "name": "Hirameki",
+  "desc": "The user crosses both swords in two point-blank diagonal cuts, carving an X into anyone in front of them and blasting them away.",
+  "subDesc": "Requires a sword in each hand.",
+  "icon": "hirameki",
+  "category": "nitoryu",
+  "effect": "special_attack",
+  "position": {
+    "x": 600.0,
+    "y": 750.0
+  },
+  "prerequisites": [
+    "otoro"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Swords Dual-Wield"
+    },
+    {
+      "label": "Cooldown",
+      "value": "15 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "37.5"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "nitoryu",
+      "costs": {
+        "weapon_mastery": 2,
+        "accuracy": 1
+      }
+    },
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 4,
+        "accuracy": 2
+      }
+    }
+  ]
+}

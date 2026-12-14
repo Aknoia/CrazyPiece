@@ -1,0 +1,27 @@
+{
+  "name": "Thunderlance Tempo",
+  "desc": "Creates a lighting bolt that goes directly to the area the user is pointing at, exploding on impact and hurting entities in its path",
+  "icon": "tempo",
+  "category": "weather",
+  "effect": "special_attack",
+  "position": {
+    "x": -20.0,
+    "y": 220.0
+  },
+  "prerequisites": [
+    "thunderbolt"
+  ],
+  "stats": [
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Buto Kaiten Ranbu",
+  "desc": "The user spins on their head like a top with more destructive force and control over their movement.",
+  "icon": "buto_kaiten_ranbu",
+  "category": "hasshoken",
+  "effect": "special_attack",
+  "position": {
+    "x": 700.0,
+    "y": 300.0
+  },
+  "prerequisites": [
+    "buto_kaiten"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "15 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "4 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 7,
+        "accuracy": 5
+      }
+    }
+  ]
+}

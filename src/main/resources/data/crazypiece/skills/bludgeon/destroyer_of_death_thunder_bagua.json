@@ -1,0 +1,48 @@
+{
+  "name": "Destroyer of Death Thunder Bagua",
+  "desc": "The user rushes towards their target, dealing massive damage. Applies dizzy, and knocks the opponent downwards. (§4Fruitless§r)",
+  "icon": "destroyer_of_death_thunder_bagua",
+  "category": "bludgeon",
+  "effect": "special_attack",
+  "position": {
+    "x": 500.0,
+    "y": 720.0
+  },
+  "prerequisites": [
+    "shinsoku_hakujaku"
+  ],
+  "stats": [
+    {
+      "label": "Requisito:",
+      "value": "Senza Frutto"
+    },
+    {
+      "label": "Cooldown",
+      "value": "45 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "44"
+    },
+    {
+      "label": "Charge",
+      "value": "1 Second"
+    },
+    {
+      "label": "Range",
+      "value": "2 Blocks"
+    },
+    {
+      "label": "Costo Haki",
+      "value": "1250"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bludgeon",
+      "costs": {
+        "weapon_mastery": 6
+      }
+    }
+  ]
+}

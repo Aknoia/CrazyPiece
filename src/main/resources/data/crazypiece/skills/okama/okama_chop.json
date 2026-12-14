@@ -1,0 +1,32 @@
+{
+  "name": "Okama Chop",
+  "desc": "The user's next blow is a stiff knife-hand chop that leaves the target blinded.",
+  "icon": "okama_chop",
+  "category": "okama",
+  "effect": "buff",
+  "position": {
+    "x": 450.0,
+    "y": 100.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "+15"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "okama",
+      "costs": {}
+    },
+    {
+      "costs": {
+        "martial": 3
+      }
+    }
+  ]
+}

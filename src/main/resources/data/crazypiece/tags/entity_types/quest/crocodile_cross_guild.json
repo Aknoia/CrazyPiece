@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hakminepiece:crocodile_cross_guild",
+      "required": false
+    },
+    {
+      "id": "minepiece:crocodile_cross_guild",
+      "required": false
+    }
+  ]
+}

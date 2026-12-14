@@ -1,0 +1,35 @@
+{
+  "name": "Nemuri Boshi",
+  "desc": "Fires a pellet, that puts the enemy to sleep for a few seconds",
+  "icon": "nemuri_boshi",
+  "category": "sniper",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 670.0
+  },
+  "prerequisites": [
+    "hissatsu"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 s"
+    },
+    {
+      "label": "Effetto",
+      "value": "Unconscius 2 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "0.8"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "accuracy": 10
+      }
+    }
+  ]
+}

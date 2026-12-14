@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:charlotte_katakuri",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:katakuri",
+      "required": false
+    }
+  ]
+}

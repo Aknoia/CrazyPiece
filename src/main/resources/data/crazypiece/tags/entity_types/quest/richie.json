@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:richie",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:richie",
+      "required": false
+    }
+  ]
+}

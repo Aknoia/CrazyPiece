@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:kuroobi",
+      "required": false
+    },
+    {
+      "id": "minepiece:kuroobi",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:kuroobi",
+      "required": false
+    }
+  ]
+}

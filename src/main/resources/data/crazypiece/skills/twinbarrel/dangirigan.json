@@ -1,0 +1,28 @@
+{
+  "name": "Dangirigan",
+  "desc": "The user fires two powerful shots, which count as slash attacks.",
+  "icon": "dangirigan",
+  "category": "twinbarrel",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 380.0
+  },
+  "prerequisites": [
+    "double_shots"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "twinbarrel",
+      "costs": {
+        "accuracy": 3
+      }
+    }
+  ]
+}

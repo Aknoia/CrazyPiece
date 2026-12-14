@@ -1,0 +1,36 @@
+{
+  "name": "Buto Kaiten",
+  "desc": "After charging up the user flips onto their head and spins forward like a top bashing into all in their way.",
+  "icon": "buto_kaiten",
+  "category": "hasshoken",
+  "effect": "special_attack",
+  "position": {
+    "x": 700.0,
+    "y": 100.0
+  },
+  "prerequisites": [
+    "buto"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "12 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "1 Second"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 5,
+        "accuracy": 3
+      }
+    }
+  ]
+}

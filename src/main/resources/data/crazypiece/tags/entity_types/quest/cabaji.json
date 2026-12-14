@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:cabaji",
+      "required": false
+    },
+    {
+      "id": "minepiece:cabaji",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:cabaji",
+      "required": false
+    }
+  ]
+}

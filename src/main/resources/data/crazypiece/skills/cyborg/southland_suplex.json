@@ -1,0 +1,39 @@
+{
+  "name": "SouthLand Suplex",
+  "desc": "The user grabs a person with both of their arms and smashes the opponent's head by throwing them backwards",
+  "icon": "southland_suplex",
+  "category": "cyborg",
+  "effect": "special_attack",
+  "position": {
+    "x": 150.0,
+    "y": 125.0
+  },
+  "prerequisites": [
+    "strong_right"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "7 Seconds"
+    },
+    {
+      "label": "Cast Time",
+      "value": "1 Second"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Esplosione",
+      "value": "Range 1 Blocco, 2.4 DMG"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

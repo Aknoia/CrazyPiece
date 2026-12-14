@@ -1,0 +1,39 @@
+{
+  "name": "Suplex",
+  "desc": "Grabs an opponent from the back and launches it into the ground",
+  "icon": "suplex",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 245.0,
+    "y": 270.0
+  },
+  "prerequisites": [
+    "genkotsu"
+  ],
+  "stats": [
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "CD",
+      "value": "7 Seconds"
+    },
+    {
+      "label": "Cast Time",
+      "value": "1 Second"
+    },
+    {
+      "label": "Esplosione",
+      "value": "1 Blocco, 2.4 DMG"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

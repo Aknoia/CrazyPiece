@@ -1,0 +1,36 @@
+{
+  "name": "Hiryu Kaen",
+  "desc": "The user jumps high up into the air and slashes their opponent. After slashing them, the user's opponent then bursts into flames from where they were slashed.",
+  "icon": "hiryu_kaen",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 550.0
+  },
+  "prerequisites": [
+    "tatsu_maki"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "12 s"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Range",
+      "value": "3"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "weapon_mastery": 8,
+        "accuracy": 2
+      }
+    }
+  ]
+}

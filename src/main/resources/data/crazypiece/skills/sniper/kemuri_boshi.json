@@ -1,0 +1,31 @@
+{
+  "name": "Kemuri Boshi",
+  "desc": "Fires a pellet that releases smoke on impact, poisoning and confusing targets",
+  "icon": "kemuri_boshi",
+  "category": "sniper",
+  "effect": "special_attack",
+  "position": {
+    "x": 260.0,
+    "y": 350.0
+  },
+  "prerequisites": [
+    "hi_no_tori_boshi"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "6 s"
+    },
+    {
+      "label": "Damage",
+      "value": "1.2"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "accuracy": 3
+      }
+    }
+  ]
+}

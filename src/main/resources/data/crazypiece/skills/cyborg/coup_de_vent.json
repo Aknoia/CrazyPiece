@@ -1,0 +1,32 @@
+{
+  "name": "Coup de Vent",
+  "desc": "Launches a powerful blast of compressed air that blows the opponent away.",
+  "icon": "coup_de_vent",
+  "category": "cyborg",
+  "effect": "special_attack",
+  "position": {
+    "x": 370.0,
+    "y": 510.0
+  },
+  "prerequisites": [
+    "cola_fuel"
+  ],
+  "stats": [
+    {
+      "label": "Damage",
+      "value": "20"
+    },
+    {
+      "label": "Cooldown",
+      "value": "12 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 3,
+        "accuracy": 2
+      }
+    }
+  ]
+}

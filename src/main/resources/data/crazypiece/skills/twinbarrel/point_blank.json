@@ -1,0 +1,40 @@
+{
+  "name": "Point Blank",
+  "desc": "The user fires a heavy point blank shot, doing massive damage and stunning their target. (§4Fruitless§r).",
+  "icon": "point_blank",
+  "category": "twinbarrel",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 530.0
+  },
+  "prerequisites": [
+    "dangirigan"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Fruitless"
+    },
+    {
+      "label": "Cooldown",
+      "value": "15 Seconds"
+    },
+    {
+      "label": "Charge",
+      "value": "1 Second"
+    },
+    {
+      "label": "Range",
+      "value": "3.25 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "twinbarrel",
+      "costs": {
+        "accuracy": 5
+      }
+    }
+  ]
+}

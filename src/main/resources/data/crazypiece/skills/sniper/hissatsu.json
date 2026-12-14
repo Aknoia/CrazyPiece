@@ -1,0 +1,30 @@
+{
+  "name": "Hissatsu",
+  "desc": "Allows the next sniper ability to instantly hit the target",
+  "icon": "hissatsu",
+  "category": "sniper",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 500.0
+  },
+  "prerequisites": [
+    "kemuri_boshi",
+    "hi_no_tori_boshi",
+    "renpatsu_namari_boshi"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "15 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "sniper",
+      "costs": {
+        "accuracy": 10
+      }
+    }
+  ]
+}

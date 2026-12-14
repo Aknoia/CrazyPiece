@@ -1,0 +1,16 @@
+{
+  "name": "Weather Cloud Tempo",
+  "desc": "Creates a cloud that can further be used by other Tempos",
+  "icon": "tempo",
+  "category": "weather",
+  "effect": "buff",
+  "position": {
+    "x": 450.0,
+    "y": 350.0
+  },
+  "prerequisites": [
+    "heat_ball",
+    "cool_ball"
+  ],
+  "unlock_options": []
+}

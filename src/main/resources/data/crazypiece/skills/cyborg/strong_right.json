@@ -1,0 +1,28 @@
+{
+  "name": "Strong Right",
+  "desc": "The user punches the opponent with an extensible short range metal fist.",
+  "icon": "strong_right",
+  "category": "cyborg",
+  "effect": "special_attack",
+  "position": {
+    "x": 350.0,
+    "y": 125.0
+  },
+  "stats": [
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Cooldown",
+      "value": "5 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 3
+      }
+    }
+  ]
+}

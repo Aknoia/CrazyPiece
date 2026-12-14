@@ -1,0 +1,35 @@
+{
+  "name": "higanbana",
+  "desc": "The user dashes forward at crazy speeds bashing their sword into their target sending them flying.",
+  "subDesc": "Requires Busoshoku Haki: Internal Destruction to be active.",
+  "icon": "higanbana",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 850.0,
+    "y": 100.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": ""
+    },
+    {
+      "label": "Range",
+      "value": "Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 5,
+        "accuracy": 5
+      }
+    }
+  ]
+}

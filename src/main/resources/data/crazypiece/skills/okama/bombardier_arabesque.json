@@ -1,0 +1,39 @@
+{
+  "name": "Bombardier Arabesque",
+  "desc": "The user springs high into the air and dives down in a swan's arabesque, crushing the target with a devastating point kick that shatters guards and craters the ground.",
+  "icon": "bombardier_arabesque",
+  "category": "okama",
+  "effect": "special_attack",
+  "position": {
+    "x": 650.0,
+    "y": 1300.0
+  },
+  "prerequisites": [
+    "bombardier"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "40"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "okama",
+      "costs": {
+        "martial": 7,
+        "accuracy": 2
+      }
+    },
+    {
+      "costs": {
+        "martial": 8,
+        "accuracy": 3
+      }
+    }
+  ]
+}

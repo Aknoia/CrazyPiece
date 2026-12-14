@@ -1,0 +1,36 @@
+{
+  "name": "Medic Bag Explosion",
+  "desc": "By sacrificing the medic bag's durability the user can heal themselves with regeneration while applying debuffs to nearby enemies.",
+  "icon": "medic_bag_explosion",
+  "category": "doctor",
+  "effect": "heal",
+  "position": {
+    "x": 620.0,
+    "y": 360.0
+  },
+  "prerequisites": [
+    "first_aid",
+    "antidote_shot"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "40 s"
+    },
+    {
+      "label": "Cura",
+      "value": "5–50 HP"
+    },
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 10
+      }
+    }
+  ]
+}

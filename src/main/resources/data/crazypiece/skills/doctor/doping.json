@@ -1,0 +1,33 @@
+{
+  "name": "Doping",
+  "desc": "Injects the target with special medicine that boosts their physical powers.",
+  "subDesc": "§aSHIFT-USE§r: User injects themselves",
+  "icon": "doping",
+  "category": "doctor",
+  "effect": "buff",
+  "position": {
+    "x": 280.0,
+    "y": 555.0
+  },
+  "prerequisites": [
+    "antidote_shot"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 3
+      }
+    },
+    {
+      "costs": {
+        "technology": 5
+      }
+    }
+  ]
+}

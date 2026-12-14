@@ -1,0 +1,52 @@
+{
+  "name": "Yachitakeru",
+  "desc": "Pouring their Conqueror's Haki into both axes, the user unleashes a storm of massive air blades that bursts outward in every direction.",
+  "subDesc": "Requires an axe in each hand and Haoshoku Infusion to use.",
+  "icon": "yachitakeru",
+  "category": "axe",
+  "effect": "special_attack",
+  "position": {
+    "x": 230.0,
+    "y": 430.0
+  },
+  "prerequisites": [
+    "yasotakeru"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "One Hand Axe"
+    },
+    {
+      "label": "Cooldown",
+      "value": "40 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "9.6"
+    },
+    {
+      "label": "Hold",
+      "value": "3 Seconds"
+    },
+    {
+      "label": "Costo Haki",
+      "value": "2000"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "axe",
+      "costs": {
+        "weapon_mastery": 10,
+        "accuracy": 10
+      }
+    },
+    {
+      "costs": {
+        "weapon_mastery": 12,
+        "accuracy": 12
+      }
+    }
+  ]
+}

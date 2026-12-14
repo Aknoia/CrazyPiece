@@ -1,0 +1,37 @@
+{
+  "name": "Ohikae na Fouette",
+  "desc": "The user dashes in and throws themselves into a backwards somersault, whipping a leg over the top into a crushing kick to the target's head.",
+  "icon": "ohikae_na_fouette",
+  "category": "okama",
+  "effect": "special_attack",
+  "position": {
+    "x": 250.0,
+    "y": 1300.0
+  },
+  "prerequisites": [
+    "grand_gouette_ano_natsu_no_hi_no_memoir"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "30"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "okama",
+      "costs": {
+        "martial": 9
+      }
+    },
+    {
+      "costs": {
+        "martial": 10
+      }
+    }
+  ]
+}

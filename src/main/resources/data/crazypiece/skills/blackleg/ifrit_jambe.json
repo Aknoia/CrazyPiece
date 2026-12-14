@@ -1,0 +1,45 @@
+{
+  "name": "Ifrit Jambe",
+  "desc": "The user heats up their legs even more than Diable Jambe, coating them in blue flames that deal additional damage and turn the flames of other blackleg abilities blue. Requires Busoshoku Haki: Internal Destruction to be Active.",
+  "icon": "ifrit_jambe",
+  "category": "blackleg",
+  "effect": "special_attack",
+  "position": {
+    "x": 400.0,
+    "y": 520.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "4-34 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "30 Seconds"
+    },
+    {
+      "label": "Speed",
+      "value": "+0.03"
+    },
+    {
+      "label": "Attack Speed",
+      "value": "+0.2"
+    },
+    {
+      "label": "Punch Damage",
+      "value": "+3"
+    }
+  ],
+  "prerequisites": [
+    "diable_jambe"
+  ],
+  "unlock_options": [
+    {
+      "needed_abilities": ["mineminenomi:busoshoku_haki_internal_destruction"],
+      "needed_class": "blackleg",
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

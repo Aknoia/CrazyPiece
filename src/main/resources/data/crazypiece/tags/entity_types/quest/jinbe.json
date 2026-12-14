@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:jinbe",
+      "required": false
+    },
+    {
+      "id": "voidcentury:jinbe",
+      "required": false
+    }
+  ]
+}

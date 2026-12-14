@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hakminepiece:rocks",
+      "required": false
+    },
+    {
+      "id": "voidcentury:rocks_xebec",
+      "required": false
+    }
+  ]
+}

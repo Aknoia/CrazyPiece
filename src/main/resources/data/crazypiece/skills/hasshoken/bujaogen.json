@@ -1,0 +1,31 @@
+{
+  "name": "Bujaogen",
+  "desc": "A high kick aimed at the head that bursts into a shockwave and breaks the target's guard.",
+  "icon": "bujaogen",
+  "category": "hasshoken",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 300.0
+  },
+  "prerequisites": [
+    "buto"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "martial": 7
+      }
+    }
+  ]
+}

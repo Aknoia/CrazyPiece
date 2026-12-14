@@ -1,0 +1,45 @@
+{
+  "name": "Otoro",
+  "desc": "The user brings both swords down in a crushing downward cut that slams enemies into the ground.",
+  "subDesc": "Requires a sword in each hand",
+  "icon": "otoro",
+  "category": "nitoryu",
+  "effect": "special_attack",
+  "position": {
+    "x": 600.0,
+    "y": 500.0
+  },
+  "prerequisites": [
+    "toro"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Swords Dual-Wield"
+    },
+    {
+      "label": "Cooldown",
+      "value": "15 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "37.5"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "nitoryu",
+      "costs": {
+        "weapon_mastery": 2,
+        "accuracy": 1
+      }
+    },
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 4,
+        "accuracy": 2
+      }
+    }
+  ]
+}

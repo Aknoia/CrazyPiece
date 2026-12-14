@@ -1,0 +1,43 @@
+{
+  "name": "Galaxy Impact",
+  "desc": "The user leaps into the air and drives a condensed ball of Conqueror's Haki into the ground causing a massive explosion.",
+  "subDesc": "Requires Haoshoku Infusion.",
+  "icon": "galaxy_impact",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 40.0,
+    "y": 420.0
+  },
+  "prerequisites": [
+    "galaxy_divide"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "90 Seconds"
+    },
+    {
+      "label": "Charge",
+      "value": "2 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "24"
+    },
+    {
+      "label": "Costo Haki",
+      "value": "1500"
+    }
+  ],
+  "unlock_options": [
+    {
+	  "needed_abilities": ["mineminenomi:haoshoku_haki_infusion"],
+      "needed_class": "brawler",
+      "costs": {
+        "martial": 15,
+        "accuracy": 5
+      }
+    }
+  ]
+}

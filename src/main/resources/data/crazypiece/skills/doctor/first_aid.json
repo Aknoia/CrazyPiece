@@ -1,0 +1,32 @@
+{
+  "name": "First Aid",
+  "desc": "Heals the user by shift-clicking or an ally by punching them.",
+  "icon": "first_aid",
+  "category": "doctor",
+  "effect": "heal",
+  "position": {
+    "x": 450.0,
+    "y": 140.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "15–65 s"
+    },
+    {
+      "label": "Cura",
+      "value": "5–50 HP"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "doctor",
+      "costs": {}
+    },
+    {
+      "costs": {
+        "technology": 3
+      }
+    }
+  ]
+}

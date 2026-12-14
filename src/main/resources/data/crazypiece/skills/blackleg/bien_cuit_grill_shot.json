@@ -1,0 +1,29 @@
+{
+  "name": "Bien Cut: Grill Shot",
+  "desc": "A strong kick that launches the user forwards and creates a grill-patterened particle to appear, which sets anyone touching it on fire",
+  "icon": "bien_cuit_grill_shot",
+  "category": "blackleg",
+  "effect": "special_attack",
+  "position": {
+    "x": 640.0,
+    "y": 680.0
+  },
+  "prerequisites": [
+    "diable_jambe"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 s"
+    },
+    {
+      "label": "Damage",
+      "value": "12 s"
+    },
+    {
+      "label": "Range",
+      "value": "1.8 Blocks"
+    }
+  ],
+  "unlock_options": []
+}

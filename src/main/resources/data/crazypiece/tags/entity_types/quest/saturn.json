@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hakminepiece:jaygarcia_saturn",
+      "required": false
+    },
+    {
+      "id": "voidcentury:saturn",
+      "required": false
+    }
+  ]
+}

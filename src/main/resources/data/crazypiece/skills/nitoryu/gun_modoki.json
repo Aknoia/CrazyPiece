@@ -1,0 +1,26 @@
+{
+  "name": "Gun Modoki",
+  "desc": "The user crosses both swords in front of them and charges forward, cutting through everything in their way and sending them flying back.",
+  "subDesc": "Requires a sword in each hand and Busoshoku Haki: Imbuing.",
+  "icon": "gun_modoki",
+  "category": "nitoryu",
+  "effect": "special_attack",
+  "position": {
+    "x": 100.0,
+    "y": 50.0
+  },
+  "unlock_options": [
+    {
+      "needed_class": "nitoryu",
+      "costs": {
+        "weapon_mastery": 4
+      }
+    },
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 5
+      }
+    }
+  ]
+}

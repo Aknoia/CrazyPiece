@@ -1,0 +1,28 @@
+{
+  "name": "Heat Egg Tempo",
+  "desc": "Used to imbue the Clima Tact with Heat Balls, while active it doubles the physical damage dealt by the clima tact",
+  "icon": "tempo",
+  "category": "weather",
+  "effect": "buff",
+  "position": {
+    "x": 620.0,
+    "y": 700.0
+  },
+  "prerequisites": [
+    "mirage_tempo"
+  ],
+  "stats": [
+    {
+      "label": "Range",
+      "value": "10 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 5,
+        "weapon_mastery": 5
+      }
+    }
+  ]
+}

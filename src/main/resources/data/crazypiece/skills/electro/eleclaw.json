@@ -1,0 +1,40 @@
+{
+  "name": "Eleclaw",
+  "desc": "The user coats their hands and weapons with lightning, enabling the use of other electric skills and giving the chance to stun foes.",
+  "icon": "eleclaw",
+  "category": "electro",
+  "effect": "special_attack",
+  "position": {
+    "x": 270.0,
+    "y": 340.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "3–9 s"
+    },
+    {
+      "label": "Damage",
+      "value": "2"
+    },
+    {
+      "label": "Attack Speed",
+      "value": "+0.35"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "mink",
+      "min_doriki": 500,
+      "costs": {
+        "martial": 3
+      }
+    },
+    {
+      "min_doriki": 500,
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

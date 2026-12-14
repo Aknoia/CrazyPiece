@@ -1,0 +1,36 @@
+{
+  "name": "Kami-E",
+  "desc": "Makes the user's body flexible like paper in order to avoid attacks",
+  "icon": "kamie",
+  "category": "rokushiki",
+  "effect": "dodge",
+  "position": {
+    "x": 580.0,
+    "y": 570.0
+  },
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "5-20 Seconds"
+    },
+    {
+      "label": "Duration",
+      "value": "3 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "human",
+      "min_doriki": 3600,
+      "costs": {
+        "martial": 10
+      }
+    },
+    {
+      "min_doriki": 3600,
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

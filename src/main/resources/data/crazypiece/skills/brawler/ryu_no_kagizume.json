@@ -1,0 +1,35 @@
+{
+  "name": "Ryu no Kagizume",
+  "desc": "The user seizes the target by the head with a dragon's claw, holds them up at arm's length, then slams them into the ground. Ignores armor and breaks the target's guard.",
+  "subDesc": "Requires an empty hand.",
+  "icon": "ryu_no_kagizume",
+  "category": "brawler",
+  "effect": "special_attack",
+  "position": {
+    "x": 840.0,
+    "y": 115.0
+  },
+  "prerequisites": [],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "25 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "2 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "16"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "brawler",
+      "costs": {
+        "martial": 10
+      }
+    }
+  ]
+}

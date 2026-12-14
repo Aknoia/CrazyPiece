@@ -1,0 +1,39 @@
+{
+  "name": "Samehada Shotei",
+  "desc": "The user concentrates their power to their palms, sending melee damage back to its owner and pushing them a few blocks back",
+  "icon": "samehada_shotei",
+  "category": "fishman",
+  "effect": "defense",
+  "position": {
+    "x": 770.0,
+    "y": 250.0
+  },
+  "prerequisites": [
+    "kachiage_haisoku"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "5–20 s"
+    },
+    {
+      "label": "Guardia",
+      "value": "100%"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "fishman",
+      "min_doriki": 3000,
+      "costs": {
+        "martial": 5
+      }
+    },
+    {
+      "min_doriki": 3000,
+      "costs": {
+        "martial": 8
+      }
+    }
+  ]
+}

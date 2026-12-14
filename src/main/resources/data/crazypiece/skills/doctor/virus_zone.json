@@ -1,0 +1,32 @@
+{
+  "name": "Virus Zone: Mummy",
+  "desc": "Throws a lingering splash potion of the mummy virus or ice oni virus.",
+  "icon": "virus_zone_mummy",
+  "category": "doctor",
+  "effect": "debuff",
+  "position": {
+    "x": 450.0,
+    "y": 700.0
+  },
+  "prerequisites": [
+    "doping",
+    "failed_experiment"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    },
+    {
+      "label": "Trasformazione Mummia",
+      "value": "10 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Sanbyakurokuju Pound Ho",
+  "desc": "The user launches a powerful ranged slash, causing great destruction",
+  "icon": "sanbyakurokuju_pound_ho",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 630.0,
+    "y": 340.0
+  },
+  "prerequisites": [
+    "shi_shishi_sonson"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "16 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "10 + 4 Area"
+    },
+    {
+      "label": "Range",
+      "value": "2"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "accuracy": 5,
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Jump Shots",
+  "desc": "The user jumps up into the air, and fires shots below.",
+  "icon": "jump_shots",
+  "category": "twinbarrel",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 70.0
+  },
+  "prerequisites": [
+    "spinning_barrel_shots"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "10 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "4.8"
+    },
+    {
+      "label": "Range",
+      "value": "6.5 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "twinbarrel",
+      "costs": {
+        "accuracy": 2
+      }
+    }
+  ]
+}

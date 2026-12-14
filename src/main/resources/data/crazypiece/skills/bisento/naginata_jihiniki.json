@@ -1,0 +1,48 @@
+{
+  "name": "Naginata Jihibiki",
+  "desc": "The user raises their pole-arm and drives its butt into the ground, sending a tremor through the earth that throws everyone standing nearby off their feet.",
+  "subDesc": "Requires a spear or pole-arm.",
+  "icon": "naginata_jihiniki",
+  "category": "bisento",
+  "effect": "special_attack",
+  "position": {
+    "x": 210.0,
+    "y": 190.0
+  },
+  "prerequisites": [
+    "koin_ryusui"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Lance"
+    },
+    {
+      "label": "Cooldown",
+      "value": "15 s"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    },
+    {
+      "label": "Range",
+      "value": "7"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bisento",
+      "costs": {
+        "weapon_mastery": 5,
+        "martial": 2
+      }
+    },
+    {
+      "costs": {
+        "weapon_mastery": 8,
+        "martial": 4
+      }
+    }
+  ]
+}

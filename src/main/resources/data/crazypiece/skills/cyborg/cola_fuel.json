@@ -1,0 +1,22 @@
+{
+  "name": "Cola Fuel",
+  "desc": "",
+  "icon": "cola",
+  "category": "cyborg",
+  "effect": "buff",
+  "position": {
+    "x": 450.0,
+    "y": 345.0
+  },
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 10
+      }
+    },
+    {
+      "needed_race": "cyborg",
+      "costs": {}
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Kamisori",
+  "desc": "A combination of Geppo and Soru, where the user uses Soru in a zigzag motion in midair, allowing extremely fast movements in three dimensions.",
+  "icon": "soru",
+  "fallback": "剃",
+  "category": "rokushiki",
+  "effect": "movement",
+  "position": {
+    "x": 750.0,
+    "y": 270.0
+  },
+  "prerequisites": [
+    "geppo",
+    "soru"
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "human",
+      "min_doriki": 1750,
+      "costs": {
+        "martial": 3
+      }
+    },
+    {
+      "min_doriki": 1750,
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

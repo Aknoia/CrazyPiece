@@ -1,0 +1,49 @@
+{
+  "name": "Pack of Sharks",
+  "desc": "The user fires densely compressed shark-shaped waterbullets at the opponent",
+  "icon": "pack_of_sharks",
+  "category": "fishman",
+  "effect": "special_attack",
+  "position": {
+    "x": 150.0,
+    "y": 250.0
+  },
+  "prerequisites": [
+    "uchimizu"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "15 s"
+    },
+    {
+      "label": "Proiettili",
+      "value": "5 "
+    },
+    {
+      "label": "Damage",
+      "value": "8 + 8 Area"
+    },
+    {
+      "label": "Range",
+      "value": "2 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "fishman",
+      "min_doriki": 5000,
+      "costs": {
+        "martial": 1,
+        "accuracy": 4
+      }
+    },
+    {
+      "min_doriki": 5000,
+      "costs": {
+        "martial": 2,
+        "accuracy": 6
+      }
+    }
+  ]
+}

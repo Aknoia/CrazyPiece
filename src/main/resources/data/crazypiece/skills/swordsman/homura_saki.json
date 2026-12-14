@@ -1,0 +1,36 @@
+{
+  "name": "Homura Saki",
+  "desc": "The user cuts diagonally through everything in front of them and fires a flaming air slash.",  
+  "icon": "homura_saki",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 650.0
+  },
+  "prerequisites": [
+    "hiryu_kaen"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "20 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "6-10"
+    },
+    {
+      "label": "Range",
+      "value": "4 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 5
+      }
+    }
+  ]
+}

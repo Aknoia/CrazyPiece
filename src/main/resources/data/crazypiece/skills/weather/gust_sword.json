@@ -1,0 +1,31 @@
+{
+  "name": "Gust Sword",
+  "desc": "Fires a concentrated wind blast forward, knocking back all enemies that it comes in contact with",
+  "icon": "gust_sword",
+  "category": "weather",
+  "effect": "special_attack",
+  "position": {
+    "x": 890.0,
+    "y": 40.0
+  },
+  "prerequisites": [
+    "fog_tempo"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "1 s"
+    },
+    {
+      "label": "Damage",
+      "value": "0.8"
+    }
+  ],
+  "unlock_options": [
+    {
+      "costs": {
+        "technology": 5
+      }
+    }
+  ]
+}

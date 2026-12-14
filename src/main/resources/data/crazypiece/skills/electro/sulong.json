@@ -1,0 +1,47 @@
+{
+  "name": "Sulong",
+  "desc": "The user reveals their true power during the full moon, enhancing their physical and electrical power. While active %s stacks are not consumed.",
+  "icon": "sulong",
+  "category": "electro",
+  "effect": "buff",
+  "position": {
+    "x": 270.0,
+    "y": 200.0
+  },
+  "prerequisites": [
+    "eleclaw"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "5-60 Seconds"
+    },
+    {
+      "label": "Punch Damage",
+      "value": "+10"
+    },
+    {
+      "label": "Step Height",
+      "value": "+1"
+    },
+    {
+      "label": "Fall Resistance",
+      "value": "+6.25"
+    },
+    {
+      "label": "Jump Height",
+      "value": "+1.05"
+    },
+    {
+      "label": "Speed",
+      "value": "+1.05"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "mink",
+      "min_doriki": 1200,
+      "costs": {}
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Whirling Mace",
+  "desc": "The user spins around hitting all nearby enemies with their blunt weapon.",
+  "icon": "whirling_mace",
+  "category": "bludgeon",
+  "effect": "special_attack",
+  "position": {
+    "x": 500.0,
+    "y": 220.0
+  },
+  "prerequisites": [
+    "thunder_bagua"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "12 Seconds"
+    },
+    {
+      "label": "Hold",
+      "value": "2 Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": "4"
+    },
+    {
+      "label": "Range",
+      "value": "6 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bludgeon",
+      "costs": {
+        "weapon_mastery": 4
+      }
+    }
+  ]
+}

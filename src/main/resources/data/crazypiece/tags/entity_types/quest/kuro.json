@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:kuro",
+      "required": false
+    },
+    {
+      "id": "minepiece:kuro",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:kuro",
+      "required": false
+    }
+  ]
+}

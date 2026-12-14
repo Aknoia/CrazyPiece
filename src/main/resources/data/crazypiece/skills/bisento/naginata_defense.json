@@ -1,0 +1,44 @@
+{
+  "name": "Naginata Defense",
+  "desc": "The user plants their feet and spins their pole-arm into a whirling wall in front of them, blocking every incoming attack and knocking projectiles out of the air.",
+  "subDesc": "The user cannot move while guarding. Guard breaking attacks shatter the stance. Requires a spear or pole-arm.",
+  "icon": "naginata_defense",
+  "category": "bisento",
+  "effect": "defense",
+  "position": {
+    "x": 450.0,
+    "y": 190.0
+  },
+  "prerequisites": [
+    "koin_ryusui"
+  ],
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Lance"
+    },
+    {
+      "label": "Cooldown",
+      "value": "30 s"
+    },
+    {
+      "label": "Durata",
+      "value": "4 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bisento",
+      "costs": {
+        "weapon_mastery": 7,
+        "martial": 4
+      }
+    },
+    {
+      "costs": {
+        "weapon_mastery": 8,
+        "martial": 5
+      }
+    }
+  ]
+}

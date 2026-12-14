@@ -1,0 +1,41 @@
+{
+  "name": "Koin Ryusui",
+  "desc": "The user whirls their pole-arm in a circle behind them, then rushes forward in a single flowing strike that cuts clean through anyone in the way.",
+  "subDesc": "Ignores armor. Requires a spear or pole-arm.",
+  "icon": "koin_ryusui",
+  "category": "bisento",
+  "effect": "special_attack",
+  "position": {
+    "x": 330.0,
+    "y": 70.0
+  },
+  "stats": [
+    {
+      "label": "Requirements:",
+      "value": "Lance"
+    },
+    {
+      "label": "Cooldown",
+      "value": "14 s"
+    },
+    {
+      "label": "Damage",
+      "value": "10"
+    },
+    {
+      "label": "Range",
+      "value": "30 Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "bisento",
+      "costs": {}
+    },
+    {
+      "costs": {
+        "weapon_mastery": 3
+      }
+    }
+  ]
+}

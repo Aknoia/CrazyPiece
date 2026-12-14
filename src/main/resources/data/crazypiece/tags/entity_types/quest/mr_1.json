@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:mr_1",
+      "required": false
+    },
+    {
+      "id": "minepiece:mr_1",
+      "required": false
+    }
+  ]
+}

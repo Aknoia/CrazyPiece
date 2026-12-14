@@ -1,0 +1,41 @@
+{
+  "name": "Kachiage Haisoku",
+  "desc": "The user delivers a powerful kick to the opponent's chin, which is stronger inside water",
+  "icon": "kachiage_haisoku",
+  "category": "fishman",
+  "effect": "special_attack",
+  "position": {
+    "x": 650.0,
+    "y": 100.0
+  },
+  "prerequisites": [],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "8 s"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Damage in acqua",
+      "value": "×2"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "fishman",
+      "min_doriki": 1500,
+      "costs": {
+        "martial": 3
+      }
+    },
+    {
+      "min_doriki": 1500,
+      "costs": {
+        "martial": 5
+      }
+    }
+  ]
+}

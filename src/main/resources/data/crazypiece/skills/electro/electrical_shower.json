@@ -1,0 +1,48 @@
+{
+  "name": "Electrical Shower",
+  "desc": "Launches the user into the air and showers down lightning bolts underneath.",
+  "subDesc": "While %s is active the cooldown of this ability is reduced by %s and the damage is increased by %s.",
+  "icon": "electrical_shower",
+  "category": "electro",
+  "effect": "special_attack",
+  "position": {
+    "x": 600.0,
+    "y": 680.0
+  },
+  "prerequisites": [
+    "electrical_tempesta"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "12 s"
+    },
+    {
+      "label": "Carica",
+      "value": "3 s"
+    },
+    {
+      "label": "Damage",
+      "value": "8"
+    },
+    {
+      "label": "Proiettili",
+      "value": "10"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "mink",
+      "min_doriki": 7000,
+      "costs": {
+        "martial": 10
+      }
+    },
+    {
+      "min_doriki": 7000,
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

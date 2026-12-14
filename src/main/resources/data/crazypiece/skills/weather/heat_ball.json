@@ -1,0 +1,29 @@
+{
+  "name": "Heat Ball",
+  "desc": "Launch a Heat Ball from your Clima Tact to use for different Tempos",
+  "subDesc": "§aSHIFT-USE§r: Loads the ball into the clima tact",
+  "icon": "heat_ball",
+  "category": "weather",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 555.0
+  },
+  "stats": [
+    {
+      "label": "CD ",
+      "value": "1 s"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "weather",
+      "costs": {}
+    },
+    {
+      "costs": {
+        "technology": 3
+      }
+    }
+  ]
+}

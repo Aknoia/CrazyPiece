@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mineminenomi:alvida",
+      "required": false
+    },
+    {
+      "id": "minepiece:alvida",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:alvida",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Divine Departure",
+  "desc": "The user unleashes a massive sword slash imbued with Conqueror's Haki that knocks back and knocks out anyone it hits. Requires Haoshoku Infusion and a sword, and drains the user's haki.",
+  "subDesc": "Requires a sword.",
+  "icon": "divine_departure",
+  "category": "swordsman",
+  "effect": "special_attack",
+  "position": {
+    "x": 1000.0,
+    "y": 100.0
+  },
+  "prerequisites": [
+    "higanbana"
+  ],
+  "stats": [
+    {
+      "label": "Cooldown",
+      "value": "Seconds"
+    },
+    {
+      "label": "Damage",
+      "value": ""
+    },
+    {
+      "label": "Range",
+      "value": "Blocks"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_class": "swordsman",
+      "costs": {
+        "weapon_mastery": 10,
+        "accuracy": 10
+      }
+    }
+  ]
+}

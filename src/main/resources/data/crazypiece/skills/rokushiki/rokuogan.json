@@ -1,0 +1,35 @@
+{
+  "name": "Rokuogan",
+  "desc": "The user places both their fists right in front of the target to focus their physical strength to launch a devastating shockwave forward",
+  "icon": "perk",
+  "fallback": "六",
+  "category": "rokushiki",
+  "effect": "special_attack",
+  "position": {
+    "x": 450.0,
+    "y": 370.0
+  },
+  "prerequisites": [
+    "geppo",
+    "tekkai",
+    "shigan",
+    "kamie",
+    "rankyaku",
+    "soru"
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "human",
+      "min_doriki": 9000,
+      "costs": {
+        "martial": 10
+      }
+    },
+    {
+      "min_doriki": 9000,
+      "costs": {
+        "martial": 15
+      }
+    }
+  ]
+}

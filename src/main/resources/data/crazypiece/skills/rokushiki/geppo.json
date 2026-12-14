@@ -1,0 +1,36 @@
+{
+  "name": "Geppo",
+  "desc": "The user kicks the air beneath them to launch themselves into the air",
+  "icon": "geppo",
+  "category": "rokushiki",
+  "effect": "movement",
+  "position": {
+    "x": 580.0,
+    "y": 280.0
+  },
+  "stats": [
+    {
+      "label": "Stacks",
+      "value": "6"
+    },
+    {
+      "label": "Cooldown",
+      "value": "2.5 Seconds"
+    }
+  ],
+  "unlock_options": [
+    {
+      "needed_race": "human",
+      "min_doriki": 1250,
+      "costs": {
+        "martial": 5
+      }
+    },
+    {
+      "min_doriki": 1250,
+      "costs": {
+        "martial": 8
+      }
+    }
+  ]
+}

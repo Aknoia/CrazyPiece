@@ -1,0 +1,20 @@
+{
+  "name": "perception Blitz",
+  "desc": "The user dashes forward with immense speed.",
+  "icon": "perception_blitz",
+  "category": "oni",
+  "effect": "movement",
+  "position": {
+    "x": 500.0,
+    "y": 100.0
+  },
+  "unlock_options": [
+    {
+      "needed_race": "oni",
+      "min_doriki": 1500,
+      "costs": {
+        "martial": 4
+      }
+    }
+  ]
+}

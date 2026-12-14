@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:hatchan",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:hatchan",
+      "required": false
+    }
+  ]
+}

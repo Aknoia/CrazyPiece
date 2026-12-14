@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minepiece:lucci_cp_9",
+      "required": false
+    },
+    {
+      "id": "trueprimepiecetwo:rob_lucci",
+      "required": false
+    }
+  ]
+}
