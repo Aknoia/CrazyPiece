@@ -1,306 +1,161 @@
-buildscript {
-    repositories {
-        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
-    }
-    dependencies {
-        classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT'
-    }
-}
-
 plugins {
-    id 'eclipse'
-    id 'idea'
-    id 'maven-publish'
-    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
 }
 
-apply plugin: 'org.spongepowered.mixin'
+// gradlew nuovoFrutto -Pscheda=<id>: lo scheletro di un frutto dalla sua scheda in docs/frutti
+apply from: 'gradle/nuovo-frutto.gradle'
 
 version = mod_version
-group = mod_group_id
+group = 'crazypiece'
 
 base {
-    archivesName = mod_id
+    archivesName = "crazypiece-${minecraft_version}"
 }
 
-// Mojang ships Java 17 to end users in 1.18+, so your mod should target Java 17.
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
-
-println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
-minecraft {
-    // The mappings can be changed at any time and must be in the following format.
-    // Channel:   Version:
-    // official   MCVersion             Official field/method names from Mojang mapping files
-    // parchment  YYYY.MM.DD-MCVersion  Open community-sourced parameter names and javadocs layered on top of official
-    //
-    // You must be aware of the Mojang license when using the 'official' or 'parchment' mappings.
-    // See more information here: https://github.com/MinecraftForge/MCPConfig/blob/master/Mojang.md
-    //
-    // Parchment is an unofficial project maintained by ParchmentMC, separate from MinecraftForge
-    // Additional setup is needed to use their mappings: https://parchmentmc.org/docs/getting-started
-    //
-    // Use non-default mappings at your own risk. They may not always work.
-    // Simply re-run your setup task after changing the mappings to update your workspace.
-    mappings channel: mapping_channel, version: mapping_version
-
-    // When true, this property will have all Eclipse/IntelliJ IDEA run configurations run the "prepareX" task for the given run configuration before launching the game.
-    // In most cases, it is not necessary to enable.
-    // enableEclipsePrepareRuns = true
-    // enableIdeaPrepareRuns = true
-
-    // This property allows configuring Gradle's ProcessResources task(s) to run on IDE output locations before launching the game.
-    // It is REQUIRED to be set to true for this template to function.
-    // See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
-    copyIdeResources = true
-
-    // When true, this property will add the folder name of all declared run configurations to generated IDE run configurations.
-    // The folder name can be set on a run configuration using the "folderName" property.
-    // By default, the folder name of a run configuration is the name of the Gradle project containing it.
-    // generateRunFolders = true
-
-    // This property enables access transformers for use in development.
-    // They will be applied to the Minecraft artifact.
-    // The access transformer file can be anywhere in the project.
-    // However, it must be at "META-INF/accesstransformer.cfg" in the final mod jar to be loaded by Forge.
-    // This default location is a best practice to automatically put the file in the right place in the final jar.
-    // See https://docs.minecraftforge.net/en/latest/advanced/accesstransformers/ for more information.
-    // accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
-
-    // Default run configurations.
-    // These can be tweaked, removed, or duplicated as needed.
-    runs {
-        // applies to all the run configs below
-        configureEach {
-            workingDirectory project.file('run')
-
-            // Recommended logging data for a userdev environment
-            // The markers can be added/remove as needed separated by commas.
-            // "SCAN": For mods scan.
-            // "REGISTRIES": For firing of registry events.
-            // "REGISTRYDUMP": For getting the contents of all registries.
-            property 'forge.logging.markers', 'REGISTRIES'
-
-            // Recommended logging level for the console
-            // You can set various levels here.
-            // Please read: https://stackoverflow.com/questions/2031163/when-to-use-the-different-log-levels
-            property 'forge.logging.console.level', 'debug'
-
-            mods {
-                "${mod_id}" {
-                    source sourceSets.main
-                }
-            }
-        }
-
-        client {
-            // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
-            property 'forge.enabledGameTestNamespaces', mod_id
-        }
-
-        server {
-            property 'forge.enabledGameTestNamespaces', mod_id
-            args '--nogui'
-        }
-
-        // This run config launches GameTestServer and runs all registered gametests, then exits.
-        // By default, the server will crash when no gametests are provided.
-        // The gametest system is also enabled by default for other run configs under the /test command.
-        gameTestServer {
-            property 'forge.enabledGameTestNamespaces', mod_id
-        }
-
-        data {
-            // example of overriding the workingDirectory set in configureEach above
-            workingDirectory project.file('run-data')
-
-            // Specify the modid for data generation, where to output the resulting resource, and where to look for existing resources.
-            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
-        }
-    }
-}
-
-// Include resources generated by data generators.
-sourceSets.main.resources { srcDir 'src/generated/resources' }
-
-mixin {
-    add sourceSets.main, 'crazypiece.refmap.json'
-    config 'crazypiece.mixins.json'
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
 }
 
 repositories {
-    // Put repositories for dependencies here
-    // ForgeGradle automatically adds the Forge maven and Maven Central for you
-
-    // If you have mod jar dependencies in ./libs, you can declare them as a repository like so.
-    // See https://docs.gradle.org/current/userguide/declaring_repositories.html#sub:flat_dir_resolver
-    // flatDir {
-    //     dir 'libs'
-    // }
-    flatDir { dir 'libs' }
-
-    maven {
-        url = 'https://repo.spongepowered.org/repository/maven-public/'
-    }
-
-	maven {
-	    url = "https://cursemaven.com"
-	    content {
-	        includeGroup "curse.maven"
-	    }
-	}  
-	
-	// Maven ufficiale di KosmX (PlayerAnimator)
-    maven {
-        name = "KosmX's maven"
-        url = 'https://maven.kosmx.dev/'
-    }
-
-    // Modrinth Maven (Kleiders Custom Renderer API)
+    mavenCentral()
     exclusiveContent {
         forRepository {
-            maven {
-                name = "Modrinth"
-                url = "https://api.modrinth.com/maven"
+            maven { url = 'https://maven.firstdark.dev/snapshots' }
+        }
+        filter { includeGroupByRegex 'com\\.lowdragmc\\..*' }
+    }
+    exclusiveContent {
+        forRepository {
+            maven { url = 'https://repo.redlance.org/public' }
+        }
+        filter { includeGroupByRegex 'com\\.zigythebird.*' }
+    }
+}
+
+sourceSets {
+    // Strumenti di sviluppo: generano gli effetti e scattano le prove. Non finiscono nel jar.
+    dev {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+
+configurations {
+    devImplementation.extendsFrom implementation
+    devRuntimeOnly.extendsFrom runtimeOnly
+}
+
+neoForge {
+    version = neo_version
+
+    addModdingDependenciesTo sourceSets.dev
+
+    mods {
+        crazypiece {
+            sourceSet sourceSets.main
+        }
+        crazypiece_dev {
+            sourceSet sourceSets.dev
+        }
+    }
+
+    runs {
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+            sourceSet = sourceSets.dev
+        }
+        client {
+            client()
+            gameDirectory = file('run/client')
+            programArguments.addAll '--username', 'Dev1'
+            jvmArgument '-Xmx3G'
+        }
+        client2 {
+            client()
+            gameDirectory = file('run/client2')
+            programArguments.addAll '--username', 'Dev2'
+            jvmArgument '-Xmx3G'
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+        // Prova a più giocatori: gradlew runServer, poi runClient e runClient2 con -PdevServer=localhost:25565
+        if (project.hasProperty('devServer')) {
+            [client, client2].each { run ->
+                run.programArguments.addAll '--quickPlayMultiplayer', project.property('devServer')
+                run.systemProperty 'crazypiece.frames', file("run/frames/${run.name}").absolutePath
+                run.systemProperty 'crazypiece.watch', 'true'
             }
         }
-        forRepositories(fg.repository) // necessario con ForgeGradle
-        filter {
-            includeGroup "maven.modrinth"
+        // Due giocatori veri con due giochi soltanto: gradlew runClient -Pporta=25599 apre il mondo Prova a chi sta sulla rete, poi
+        // runClient2 -PdevServer=localhost:25599
+        if (project.hasProperty('porta')) {
+            client.programArguments.addAll '--quickPlaySingleplayer', 'Prova'
+            client.systemProperty 'crazypiece.lan', project.property('porta')
+        }
+        // Prove automatiche in un mondo singolo, saves/Prova nella propria cartella: scrivono l'esito nel log e chiudono il
+        // gioco. gradlew runCheck prova le mosse, runCheckLevels livello e statistiche, runCheckHaki l'Ambizione, runCheckGoro il fulmine, runCheckLoad
+        // misura quanto pesano gli effetti e va lanciata da sola
+        [check: 'moves', checkLevels: 'levels', checkHaki: 'haki', checkGoro: 'goro', checkGui: 'gui', checkHie: 'hie', checkGomu: 'gomu', checkLeopard: 'leopard', checkOpe: 'ope', checkSube: 'sube', checkKira: 'kira', checkBomu: 'bomu', checkSupa: 'supa', checkToge: 'toge', checkBane: 'bane', checkKiro: 'kiro', checkBara: 'bara', checkGasu: 'gasu', checkMoku: 'moku', checkYuki: 'yuki', checkDoru: 'doru', checkDoku: 'doku', checkSuna: 'suna', checkMoney: 'money', checkShop: 'shop', checkFactions: 'factions', checkBounty: 'bounty', checkClaims: 'claims', checkEarnings: 'earnings', checkSeats: 'seats', checkCrews: 'crews', checkRound: 'round', checkLan: 'lan', checkFighters: 'fighters', checkBeta: 'beta', checkNuma: 'numa', checkLoad: 'load'].each { name, what ->
+            create(name) {
+                client()
+                gameDirectory = file("run/${name}")
+                programArguments.addAll '--username', 'Dev1', '--quickPlaySingleplayer', 'Prova'
+                jvmArgument '-Xmx3G'
+                systemProperty 'crazypiece.check', what
+                systemProperty 'crazypiece.part', providers.gradleProperty('parte').getOrElse('')
+                systemProperty 'crazypiece.load', providers.gradleProperty('load').getOrElse('')
+                systemProperty 'crazypiece.frames', file("run/frames/${name}").absolutePath
+            }
+        }
+        // Più frutti in un solo gioco, uno dopo l'altro: gradlew runCheckFruits "-Pfrutti=gasu,moku,yuki"
+        checkFruits {
+            client()
+            def fruits = providers.gradleProperty('frutti').getOrElse('gasu')
+            gameDirectory = file('run/checkFruits')
+            programArguments.addAll '--username', 'Dev1', '--quickPlaySingleplayer', fruits.contains(',') ? "Prova_${fruits.split(',')[0]}".toString() : 'Prova'
+            jvmArgument '-Xmx3G'
+            systemProperty 'crazypiece.check', fruits
+            systemProperty 'crazypiece.part', providers.gradleProperty('parte').getOrElse('')
+            systemProperty 'crazypiece.frames', file('run/frames/checkFruits').absolutePath
+        }
+        // Riscrive i file .fx dalle ricette in src/dev; con -Pfx=mera/hiken ne riscrive uno solo
+        authorFx {
+            client()
+            gameDirectory = file('run/author')
+            systemProperty 'crazypiece.authorFx', file('src/main/resources/assets/crazypiece/fx').absolutePath
+            systemProperty 'crazypiece.authorFx.only', providers.gradleProperty('fx').getOrElse('')
         }
     }
 }
 
 dependencies {
-    // Specify the version of Minecraft to use.
-    // Any artifact can be supplied so long as it has a "userdev" classifier artifact and is a compatible patcher artifact.
-    // The "userdev" classifier will be requested and setup by ForgeGradle.
-    // If the group id is "net.minecraft" and the artifact id is one of ["client", "server", "joined"],
-    // then special handling is done to allow a setup of a vanilla dependency without the use of an external repository.
-    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    // Ogni jar contiene già le proprie librerie; quelle transitive chiederebbero versioni diverse da Minecraft.
+    implementation("com.lowdragmc.ldlib2:ldlib2-neoforge-${minecraft_version}:${ldlib2_version}:all") { transitive = false }
+    implementation("com.lowdragmc.photon:photon-neoforge-${minecraft_version}:${photon_version}:all") { transitive = false }
+    implementation("com.zigythebird.playeranim:PlayerAnimationLibNeo:${pal_version}+mc.${minecraft_version}") { transitive = false }
 
-    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
-
-    // Valkyrien Skies 2 for Minecraft 1.20.1 Forge
-    implementation fg.deobf("curse.maven:valkyrien-skies-258371:7906689")
-
-    // Mine Mine no Mi (deobfuscated by ForgeGradle for the development run)
-    implementation fg.deobf("curse.maven:mine-mine-no-mi-78726:9108443")
-
-    // Awaken Path requires AkumaLib; both are loaded in the Eclipse runClient environment.
-    implementation fg.deobf("curse.maven:akumalib-1678152:9668586")
-    implementation fg.deobf("curse.maven:mine-mine-no-mi-awaken-path-1435417:9247094")
-
-    // Blitz Utility for Mine Mine No Mi 0.0.6 (Forge 1.20.1), downloaded and deobfuscated by ForgeGradle.
-    implementation fg.deobf("curse.maven:blitz-utility-for-mine-mine-no-mi-1749874:9548110")
-
-    // Mine Mine No Mi BlackBlades 1.6.0 (Forge 1.20.1), downloaded and deobfuscated by ForgeGradle.
-    implementation fg.deobf("curse.maven:mine-mine-no-mi-blackblades-1396011:9610817")
-
-    // Cart's MMNM Addon 0.9.0 for Minecraft 1.20.1 (CurseForge file 8385081).
-    implementation fg.deobf("curse.maven:carts-mmnm-addon-1143743:8385081")
-    
-    // True Prime Piece 
-    implementation fg.deobf("curse.maven:true-prime-piece-639390:7214153")
-    
-    // Mine Piece ver15 for Minecraft 1.20.1 Forge
-	implementation fg.deobf("curse.maven:mine-piece-684962:9146852")
-
-	// HakminePiece Version 11 
-	implementation fg.deobf("curse.maven:hak-minepiece-1213783:7308741")
-	
-	// Better Combat
-	implementation fg.deobf("curse.maven:better-combat-by-daedelus-639842:5266134")
-	
-	// Healthline
-	implementation fg.deobf("curse.maven:heartline-1716563:9378460")
-	
-	// Void Century
-	//implementation fg.deobf("curse.maven:mine-piece-void-century-1667984:10121274")
-	implementation fg.deobf("local:voidcentury:6.52")
-	
-	// Spark
-	implementation fg.deobf("curse.maven:spark-361579:4738952")
-	
-	// Construction Wand
-	//implementation fg.deobf("curse.maven:construction-wand-399558:4684054")
-	
-
-	//////////// Dependencies ////////////////////////
-    implementation 'local:kotlinforforge:4.12.0-all'
-    
-    // Pekhui
-    //implementation fg.deobf("curse.maven:pehkui-319596:5393101")
-    implementation fg.deobf("local:pehkui-319596:5393101")
-    
-    // BendyLib 4.0.0
-    implementation fg.deobf("maven.modrinth:aRnIEV0F:df4Yfl6J")
-    
-    // GeckoLib 4.8 (1.20.1 Forge)
-	implementation fg.deobf("curse.maven:geckolib-388172:7017796")
-	
-	// PlayerAnimator 1.0.2-rc1 (1.20 / 1.20.1 Forge)
-	implementation fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:1.0.2-rc1+1.20")
-	
-	// Kleiders Custom Renderer API 7.4.1 (1.20.1 Forge)
-	implementation fg.deobf("maven.modrinth:oaG6aa1j:u7GegV7U")
-	
-	compileOnly fg.deobf("curse.maven:photon-871522:7501597")
+    // Servono solo al compilatore per leggere le firme di Photon e Player Animation Library
+    compileOnly("com.lowdragmc.kilagraph:kilagraph-neoforge-${minecraft_version}:${kilagraph_version}") { transitive = false }
+    compileOnly("com.zigythebird:mochafloats:${mocha_version}") { transitive = false }
+    devCompileOnly("com.lowdragmc.kilagraph:kilagraph-neoforge-${minecraft_version}:${kilagraph_version}") { transitive = false }
 }
 
-// This block of code expands all declared replace properties in the specified resource targets.
-// A missing property will result in an error. Properties are expanded using ${} Groovy notation.
-// When "copyIdeResources" is enabled, this will also run before the game launches in IDE environments.
-// See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
-tasks.named('processResources', ProcessResources).configure {
-    var replaceProperties = [
-            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
-            forge_version: forge_version, forge_version_range: forge_version_range,
-            loader_version_range: loader_version_range,
-            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
-            mod_authors: mod_authors, mod_description: mod_description,
+tasks.named('processResources', ProcessResources) {
+    def props = [
+            version          : version,
+            minecraft_version: minecraft_version,
+            neo_version      : neo_version,
+            photon_version   : photon_version,
+            pal_version      : pal_version,
     ]
-    inputs.properties replaceProperties
-
-    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
-        expand replaceProperties + [project: project]
-    }
-}
-
-// Example for how to get properties into the manifest for reading at runtime.
-tasks.named('jar', Jar).configure {
-    manifest {
-        attributes([
-                'Specification-Title'     : mod_id,
-                'Specification-Vendor'    : mod_authors,
-                'Specification-Version'   : '1', // We are version 1 of ourselves
-                'Implementation-Title'    : project.name,
-                'Implementation-Version'  : project.jar.archiveVersion,
-                'Implementation-Vendor'   : mod_authors,
-                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
-                'MixinConfigs'            : 'crazypiece.mixins.json'
-        ])
-    }
-
-    // This is the preferred method to reobfuscate your jar file
-    finalizedBy 'reobfJar'
-}
-
-
-
-// Example configuration to allow publishing using the maven-publish plugin
-publishing {
-    publications {
-        register('mavenJava', MavenPublication) {
-            artifact jar
-        }
-    }
-    repositories {
-        maven {
-            url "file://${project.projectDir}/mcmodsrepo"
-        }
-    }
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
 }
 
 tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+    options.encoding = 'UTF-8'
 }

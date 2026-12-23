@@ -1,0 +1,1515 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "yuki/fubuki": {
+      "animation_length": 0.9,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -40,
+                -50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.15": {
+              "vector": [
+                -60,
+                0,
+                80
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                -60,
+                0,
+                80
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -40,
+                50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.15": {
+              "vector": [
+                -60,
+                0,
+                -80
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                -60,
+                0,
+                -80
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.15": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/yuki_rabi": {
+      "animation_length": 0.9,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -100,
+                0,
+                10
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.7": {
+              "vector": [
+                -100,
+                0,
+                10
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -100,
+                0,
+                -10
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.7": {
+              "vector": [
+                -100,
+                0,
+                -10
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                12,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.7": {
+              "vector": [
+                12,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.9": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/kamakura": {
+      "animation_length": 0.6,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.08": {
+              "vector": [
+                -90,
+                -30,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                -90,
+                -30,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.08": {
+              "vector": [
+                -90,
+                30,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                -90,
+                30,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.08": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.08": {
+              "vector": [
+                -14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                -14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_leg": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.08": {
+              "vector": [
+                12,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                12,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/kamakura_jussoushi_charge.windup": {
+      "animation_length": 1.2,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.4": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "1.2": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.4": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "1.2": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.4": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "1.2": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      }
+    },
+    "yuki/kamakura_jussoushi_charge.loop": {
+      "animation_length": 0.4,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -150,
+                0,
+                28
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -150,
+                0,
+                -28
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/kamakura_jussoushi": {
+      "animation_length": 0.8,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -70,
+                -50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                -70,
+                -50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -150,
+                0,
+                -24
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -70,
+                50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                -70,
+                50,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                16,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                16,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/yuki_gaki": {
+      "animation_length": 0.8,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -20,
+                0,
+                20
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.14": {
+              "vector": [
+                -160,
+                0,
+                14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                -160,
+                0,
+                14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -20,
+                0,
+                -20
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.14": {
+              "vector": [
+                -160,
+                0,
+                -14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                -160,
+                0,
+                -14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                20,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.14": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.55": {
+              "vector": [
+                -8,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/snow_embrace.windup": {
+      "animation_length": 0.2,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -84,
+                -44,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.2": {
+              "vector": [
+                -84,
+                -44,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -84,
+                44,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.2": {
+              "vector": [
+                -84,
+                44,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.2": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      }
+    },
+    "yuki/snow_embrace.loop": {
+      "animation_length": 0.4,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -84,
+                -44,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -84,
+                -47,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -84,
+                -44,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -84,
+                44,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -84,
+                47,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -84,
+                44,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/mannen_yuki_charge.windup": {
+      "animation_length": 0.6,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.3": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.3": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.3": {
+              "vector": [
+                -16,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.6": {
+              "vector": [
+                -16,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      }
+    },
+    "yuki/mannen_yuki_charge.loop": {
+      "animation_length": 0.4,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -16,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -18,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [
+                -16,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/mannen_yuki": {
+      "animation_length": 0.8,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                30,
+                0,
+                40
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.12": {
+              "vector": [
+                -130,
+                -20,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                -130,
+                -20,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                30,
+                0,
+                -40
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.12": {
+              "vector": [
+                -60,
+                20,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                -60,
+                20,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -16,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.12": {
+              "vector": [
+                40,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                40,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.12": {
+              "vector": [
+                -26,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                -26,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_leg": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.12": {
+              "vector": [
+                24,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                24,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/tabira_yuki": {
+      "animation_length": 0.45,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -90,
+                60,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.09": {
+              "vector": [
+                -84,
+                -60,
+                20
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.26": {
+              "vector": [
+                -84,
+                -60,
+                20
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                34,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.09": {
+              "vector": [
+                6,
+                -36,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.26": {
+              "vector": [
+                6,
+                -36,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.09": {
+              "vector": [
+                24,
+                0,
+                -14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.26": {
+              "vector": [
+                24,
+                0,
+                -14
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "yuki/body": {
+      "animation_length": 0.25,
+      "bones": {
+        "torso": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.05": {
+              "vector": [
+                -6,
+                8,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.1": {
+              "vector": [
+                -6,
+                8,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    }
+  }
+}

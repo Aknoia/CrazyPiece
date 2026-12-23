@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"arm":{"animation_length":1.0,"bones":{"right_arm":{"rotation":{"0.0":{"vector":[-90,0,0]},"1.0":{"vector":[-90,0,0]}}},"left_arm":{"rotation":{"0.0":{"vector":[35,0,-20]},"1.0":{"vector":[35,0,-20]}}},"torso":{"rotation":{"0.0":{"vector":[6,-18,0]},"1.0":{"vector":[6,-18,0]}}}}}}}

@@ -1,0 +1,41 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "crazypiece"
+version = "${version}"
+displayName = "CrazyPiece"
+description = "I frutti del diavolo e l'Haki di One Piece."
+
+[[mixins]]
+config = "crazypiece.mixins.json"
+
+[[dependencies.crazypiece]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.crazypiece]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.crazypiece]]
+# Anche sul server: Photon registra canali di rete obbligatori e senza di lui nessun client riesce a entrare
+modId = "photon"
+type = "required"
+versionRange = "[${photon_version},)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.crazypiece]]
+modId = "player_animation_library"
+type = "required"
+versionRange = "[${pal_version},)"
+ordering = "AFTER"
+side = "CLIENT"

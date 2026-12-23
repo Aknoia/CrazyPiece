@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "crazypiece:block/poster"},
+    "facing=east": {"model": "crazypiece:block/poster", "y": 90},
+    "facing=south": {"model": "crazypiece:block/poster", "y": 180},
+    "facing=west": {"model": "crazypiece:block/poster", "y": 270}
+  }
+}

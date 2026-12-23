@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crazypiece:item/kiro_kiro_no_mi"
+  }
+}

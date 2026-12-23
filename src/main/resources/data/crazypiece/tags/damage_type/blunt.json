@@ -1,0 +1,17 @@
+{
+  "values": [
+    "minecraft:fall",
+    "minecraft:falling_anvil",
+    "minecraft:falling_block",
+    "minecraft:fly_into_wall",
+    "minecraft:mob_attack",
+    "minecraft:mob_attack_no_aggro",
+    "minecraft:player_attack",
+    "crazypiece:gomu_blow",
+    "crazypiece:sube_slide",
+    "crazypiece:kira_ram",
+    "crazypiece:bane_spring",
+    "crazypiece:kiro_weight",
+    "crazypiece:bara_fist"
+  ]
+}

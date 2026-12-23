@@ -1,0 +1,1 @@
+{"faction": "marines", "min_rank": "ensign", "min_level": 10, "goal": {"type": "defeat", "who": "minecraft:vindicator", "count": 4}, "merit": 30, "belly": 20000}

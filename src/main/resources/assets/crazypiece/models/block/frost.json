@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/thin_block",
+  "render_type": "minecraft:translucent",
+  "textures": { "particle": "crazypiece:block/frost", "frost": "crazypiece:block/frost" },
+  "elements": [
+    {
+      "from": [0, 0, 0], "to": [16, 1, 16],
+      "faces": {
+        "up": { "texture": "#frost", "uv": [0, 0, 2, 2] },
+        "north": { "texture": "#frost", "uv": [0, 0, 2, 0.125], "cullface": "north" },
+        "south": { "texture": "#frost", "uv": [0, 0, 2, 0.125], "cullface": "south" },
+        "west": { "texture": "#frost", "uv": [0, 0, 2, 0.125], "cullface": "west" },
+        "east": { "texture": "#frost", "uv": [0, 0, 2, 0.125], "cullface": "east" }
+      }
+    }
+  ]
+}

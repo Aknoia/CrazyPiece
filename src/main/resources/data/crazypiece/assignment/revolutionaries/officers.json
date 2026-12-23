@@ -1,0 +1,1 @@
+{"faction": "revolutionaries", "min_rank": "soldier", "min_level": 10, "goal": {"type": "defeat", "who": "minecraft:vindicator", "count": 3}, "unseen": true, "merit": 25}

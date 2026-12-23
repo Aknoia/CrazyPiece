@@ -1,0 +1,15 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "crazypiece_dev"
+version = "0"
+displayName = "CrazyPiece Dev"
+description = "Strumenti di sviluppo, mai distribuiti."
+
+[[dependencies.crazypiece_dev]]
+modId = "crazypiece"
+type = "required"
+ordering = "AFTER"
+side = "BOTH"

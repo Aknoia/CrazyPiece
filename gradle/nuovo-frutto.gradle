@@ -1,0 +1,355 @@
+// gradlew nuovoFrutto -Pscheda=hie
+// Legge docs/frutti/hie.md e crea lo scheletro del frutto: mosse, effetti e corpo da riempire, oggetto, testi, danno, prove.
+// Prima controlla tutto, poi scrive: se la scheda ha un errore o il frutto c'è già, non tocca nessun file.
+
+import javax.imageio.ImageIO
+import java.awt.image.BufferedImage
+
+tasks.register('nuovoFrutto') {
+    group = 'crazypiece'
+    description = 'Crea lo scheletro di un frutto dalla sua scheda: -Pscheda=<id>'
+    doLast {
+        def slug = providers.gradleProperty('scheda').getOrNull()
+        if (!slug) throw new GradleException('Manca la scheda: gradlew nuovoFrutto -Pscheda=<id>')
+        def card = file("docs/frutti/${slug}.md")
+        if (!card.exists()) throw new GradleException("Non trovo ${card}. Parti da docs/frutti/MODELLO.md")
+        def errors = []
+        def stopIfWrong = {
+            if (errors) throw new GradleException("Niente è stato scritto. Da sistemare:\n- ${errors.unique().join('\n- ')}")
+        }
+
+        // ---- scheda ----
+        def table = { String title ->
+            def lines = card.getText('UTF-8').readLines()
+            int start = lines.findIndexOf { it.trim() == "## ${title}" }
+            if (start < 0) { errors << "manca la sezione ${title}"; return [] }
+            def rows = lines.drop(start + 1).takeWhile { !it.startsWith('## ') }.findAll { it.startsWith('|') }
+                    .collect { it.trim()[1..-2].split(/\|/, -1)*.trim() }
+            if (rows.size() < 3) { errors << "la tabella ${title} è vuota"; return [] }
+            rows.drop(2).findAll { row ->
+                if (row.size() != rows[0].size()) errors << "${title}: la riga '${row[0]}' ha ${row.size()} colonne invece di ${rows[0].size()}"
+                row.size() == rows[0].size()
+            }.collect { [rows[0], it].transpose().collectEntries() }
+        }
+        def data = table('Dati').collectEntries { [it.Campo, it.Valore] }
+        def moves = table('Mosse')
+        def texts = table('Testi').collectEntries { [it.Chiave, [it_it: it.Italiano, en_us: it.Inglese]] }
+
+        def id = data.id ?: ''
+        if (id != slug) errors << "l'id '${id}' non è quello del file, '${slug}'"
+        if (!(id ==~ /[a-z]+/)) errors << 'id: una sola parola di lettere minuscole'
+        ['nome', 'oggetto', 'danno'].each { if (!data[it]) errors << "manca ${it} nei Dati" }
+        ['oggetto', 'danno'].each { if (data[it] && !(data[it] ==~ /[a-z0-9_]+/)) errors << "${it}: solo minuscole, cifre e _" }
+        if (!(data.classe in ['Rogia', 'Paramisha', 'Zoo Zoo'])) errors << 'classe: Rogia, Paramisha o Zoo Zoo'
+        def colors = (data.colori ?: '').split(/\s+/).findAll { it ==~ /#[0-9A-Fa-f]{6}/ }
+        if (colors.size() != 3) errors << 'colori: servono tre #RRGGBB'
+
+        def seconds = { move, column ->
+            if (!(move[column] ==~ /\d+(\.\d+)?/)) { errors << "${move.id}: ${column} deve essere un numero"; return 1 }
+            Math.round(move[column].toBigDecimal() * 20)
+        }
+        def source = file('src/main/java/crazypiece')
+        def dev = file('src/dev/java/crazypiece/dev')
+        def assets = file('src/main/resources/assets/crazypiece')
+        def oldTexts = new File(assets, 'lang/it_it.json').getText('UTF-8')
+        if (!moves) errors << 'nessuna mossa'
+        moves*.id.countBy { it }.each { name, count -> if (count > 1) errors << "${name}: due mosse con lo stesso id" }
+        moves.each { move ->
+            if (!(move.id ==~ /[a-z][a-z0-9_]*/)) errors << "'${move.id}': id con sole minuscole, cifre e _"
+            if (!(move.Tipo in ['tocco', 'carica', 'tenuta'])) errors << "${move.id}: il tipo è tocco, carica o tenuta"
+            move.cooldown = seconds(move, 'Ricarica')
+            move.time = move.Tipo == 'tocco' ? 0 : seconds(move, 'Tempo')
+            if (!(move.Portata ==~ /\d+(\.\d+)?/)) errors << "${move.id}: Portata deve essere un numero di blocchi"
+            if (!move.Chi || !move.Capitolo) errors << "${move.id}: servono chi la usa e il capitolo, o ?"
+            if (oldTexts.contains("\"move.crazypiece.${move.id}\"")) errors << "${move.id}: esiste già una mossa con questo id"
+            move.name = move.id.split('_')*.capitalize().join('')
+            move.cue = move.id.toUpperCase()
+        }
+        (['power', 'style', 'limits', 'death', 'death.player'] + moves*.id).each { key ->
+            if (!texts[key]?.it_it || !texts[key]?.en_us) errors << "Testi: manca '${key}' in italiano o in inglese"
+        }
+
+        stopIfWrong()
+
+        def Id = id.capitalize(), ID = id.toUpperCase()
+        def rogia = data.classe == 'Rogia'
+        def writes = [:]    // file -> testo: si scrivono solo alla fine, tutti insieme
+        def fill = { String text, Map more = [:] ->
+            ([id: id, Id: Id, ID: ID, nome: data.nome, danno: data.danno] + more).each { key, value -> text = text.replace("@${key}@", value.toString()) }
+            text
+        }
+        def create = { File target, String text ->
+            if (target.exists()) errors << "esiste già ${projectDir.toPath().relativize(target.toPath())}"
+            writes[target] = text
+        }
+        def change = { File target, Closure<String> edit ->
+            def before = writes[target] ?: target.getText('UTF-8').replace('\r\n', '\n')
+            def after = edit(before)
+            if (after == before) errors << "${target.name}: non trovo il punto da modificare, lo script va aggiornato"
+            writes[target] = after
+        }
+        def before = { String text, String anchor, String added -> text.contains(anchor) ? text.replaceFirst(java.util.regex.Pattern.quote(anchor), java.util.regex.Matcher.quoteReplacement(added + anchor)) : text }
+        def imported = { String text, String... names ->
+            def block = (text =~ /(?m)(^import crazypiece\.[\w.]+;\n)+/)
+            if (!block.find()) return text
+            def lines = (block.group().readLines() + names.collect { "import ${it};".toString() }).unique().sort()
+            text.substring(0, block.start()) + lines.join('\n') + '\n' + text.substring(block.end())
+        }
+
+        // ---- codice del frutto ----
+        def fruitDir = new File(source, "fruit/${id}")
+        def cues = []       // nome della costante, file, vero se è un effetto tenuto
+        moves.each { move ->
+            if (move.Tipo == 'carica') cues << [move.cue + '_CHARGE', move.id + '_charge', move]
+            cues << [move.cue, move.id, move.Tipo == 'tenuta' ? move : null]
+        }
+        if (rogia) cues << ['BODY', 'body', null]
+
+        create(new File(fruitDir, "${Id}Fx.java"), fill('''package crazypiece.fruit.@id@;
+
+import crazypiece.CrazyPiece;
+import crazypiece.fx.FxCue;
+
+/** Gli effetti del frutto @nome@. */
+public final class @Id@Fx {
+@cues@
+
+    public static final FxCue[] ALL = {@all@};
+
+    private @Id@Fx() {}
+
+    private static FxCue cue(String name, int range) {
+        return new FxCue(CrazyPiece.id("@id@/" + name), range, 1);
+    }
+}
+''', [cues: cues.collect { "    public static final FxCue ${it[0]} = cue(\"${it[1]}\", 128);" }.join('\n'),
+      all: cues.collect { it[0] }.collate(6).collect { it.join(', ') }.join(',\n            ')]))
+
+        def castOf = [
+                tocco : ['Quick', '@cooldown@', 'cast(LivingEntity caster)'],
+                carica: ['Charged', '@cooldown@, @Id@Fx.@cue@_CHARGE, @time@', 'cast(LivingEntity caster, float charge)'],
+                tenuta: ['Sustained', '@cooldown@, @Id@Fx.@cue@, 5, @time@', 'sustain(LivingEntity caster, int tick)']]
+        def classes = moves.collect { move ->
+            def (kind, args, method) = castOf[move.Tipo]
+            def body = move.Tipo == 'tenuta' ? '' : '''            Fx.burst(Hits.level(caster), @Id@Fx.@cue@, new FxAnchor.Body(caster.getId()),
+                    Aim.end(caster, caster.getEyePosition(), RANGE), 1);
+'''
+            fill("""    /** ${texts[move.id]?.it_it} */
+    private static final class @name@ extends Move.${kind} {
+        private static final double RANGE = ${move.Portata};
+
+        private @name@() {
+            super("@move@", ${args});
+        }
+
+        @Override
+        protected void ${method} {
+            // DA FARE: la mossa si vede ma non fa ancora niente.
+${body}        }
+    }
+""", [name: move.name, move: move.id, cue: move.cue, cooldown: move.cooldown, time: move.time])
+        }.join('\n')
+        create(new File(fruitDir, "${Id}Moves.java"), fill('''package crazypiece.fruit.@id@;
+
+import crazypiece.CrazyPiece;
+import crazypiece.combat.Hits;
+import crazypiece.fx.Fx;
+import crazypiece.fx.FxAnchor;
+import crazypiece.move.Aim;
+import crazypiece.move.Move;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.damagesource.DamageType;
+import net.minecraft.world.entity.LivingEntity;
+
+import java.util.List;
+
+/** Le mosse del @nome@. Stile: @style@ La ricerca è in docs/frutti/@id@.md. */
+public final class @Id@Moves {
+    static final ResourceKey<DamageType> DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, CrazyPiece.id("@danno@"));
+
+    public static final List<Move> ALL = List.of(
+            @list@);
+
+    private @Id@Moves() {}
+
+@classes@}
+''', [style: texts.style?.it_it, list: moves.collect { "new ${it.name}()" }.collate(5).collect { it.join(', ') }.join(',\n            '), classes: classes]))
+
+        create(new File(fruitDir, "${Id}Body.java"), fill(rogia ? '''package crazypiece.fruit.@id@;
+
+import crazypiece.fruit.DevilFruit;
+import crazypiece.fruit.RogiaBody;
+import net.neoforged.bus.api.IEventBus;
+
+/** Il corpo del @nome@: i colpi lo attraversano. */
+public final class @Id@Body {
+    private @Id@Body() {}
+
+    public static void register(IEventBus gameBus) {
+        // DA FARE: che cosa vince su questo elemento, e che cosa non lo tocca anche se nessun corpo colpisce.
+        new RogiaBody(DevilFruit.@ID@, @Id@Fx.BODY, source -> false, source -> false).register(gameBus);
+    }
+}
+''' : '''package crazypiece.fruit.@id@;
+
+import net.neoforged.bus.api.IEventBus;
+
+/** Ciò che il corpo del @nome@ fa da solo, senza una mossa. */
+public final class @Id@Body {
+    private @Id@Body() {}
+
+    public static void register(IEventBus gameBus) {
+        // DA FARE: resistenze e debolezze.
+    }
+}
+'''))
+
+        // ---- registrazioni ----
+        def hex = colors.size() == 3 ? colors.collect { it.substring(1).toUpperCase() } : ['FFFFFF'] * 3
+        change(new File(source, 'fruit/DevilFruit.java')) { text ->
+            // Copia l'ultima voce, così segue da sola un eventuale campo in più, come il colore.
+            def entry = (text =~ /(?s)\n    ([A-Z]+)\("([a-z]+)", "(\w+)",([^;]*?)\);\n/)
+            if (!entry.find()) return text
+            def last = entry.group().substring(entry.group().lastIndexOf('\n    ' + (entry.group() =~ /\n    ([A-Z]+)\("/).collect { it[1] }.last()))
+            def parts = (last =~ /(?s)\n    ([A-Z]+)\("([a-z]+)", "(\w+)",(.*)\);\n/)
+            parts.find()
+            def rest = parts.group(4).replaceAll(/\w+Moves\.ALL/, "${Id}Moves.ALL").replaceAll(/\w+Body::register/, "${Id}Body::register")
+                    .replaceAll(/0x([0-9A-Fa-f]{2})?[0-9A-Fa-f]{6}\b/) { all, alpha -> "0x${alpha ?: ''}${hex[0]}" }
+            def at = text.indexOf(last) + last.length() - 3
+            imported(text.substring(0, at) + "),\n    ${ID}(\"${id}\", \"${data.oggetto}\",${rest});\n" + text.substring(at + 3),
+                    "crazypiece.fruit.${id}.${Id}Body", "crazypiece.fruit.${id}.${Id}Moves")
+        }
+        change(new File(source, 'client/CrazyPieceClient.java')) { text ->
+            def at = text.lastIndexOf('FxClient.preload(')
+            if (at < 0) return text
+            def end = text.indexOf('\n', at) + 1
+            imported(text.substring(0, end) + "        FxClient.preload(${Id}Fx.ALL);\n" + text.substring(end), "crazypiece.fruit.${id}.${Id}Fx")
+        }
+
+        // ---- dati e testi ----
+        def resources = file('src/main/resources/data/crazypiece')
+        create(new File(resources, "damage_type/${data.danno}.json"), fill('''{
+  "message_id": "crazypiece.@danno@",
+  "scaling": "never",
+  "exhaustion": 0.1
+}
+'''))
+        change(new File(resources, 'tags/damage_type/devil_fruit.json')) { it.replaceFirst(/"\n  \]/, "\",\n    \"crazypiece:${data.danno}\"\n  ]") }
+        create(new File(assets, "models/item/${data.oggetto}.json"), """{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crazypiece:item/${data.oggetto}"
+  }
+}
+""")
+        def types = [it_it: ['Rogia': 'Rogia', 'Paramisha': 'Paramisha', 'Zoo Zoo': 'Zoo Zoo'],
+                     en_us: ['Rogia': 'Logia', 'Paramisha': 'Paramecia', 'Zoo Zoo': 'Zoan']]
+        def chapter = { String lang, move ->
+            def number = move.Capitolo.replace('?', '').trim()
+            def many = number ==~ /.*[,-].*/
+            def word = lang == 'it_it' ? (many ? 'capitoli' : 'capitolo') : (many ? 'chapters' : 'chapter')
+            def doubt = lang == 'it_it' ? 'da verificare' : 'to be verified'
+            "${move.Chi}, ${[word, number, move.Capitolo.contains('?') ? doubt : ''].findAll().join(' ')}"
+        }
+        ['it_it', 'en_us'].each { lang ->
+            def lines = [["item.crazypiece.${data.oggetto}", data.nome],
+                         ["death.attack.crazypiece.${data.danno}", texts.death?.get(lang)],
+                         ["death.attack.crazypiece.${data.danno}.player", texts['death.player']?.get(lang)],
+                         ["fruit.crazypiece.${id}.type", types[lang][data.classe]]]
+            ['power', 'style', 'limits'].each { lines << ["fruit.crazypiece.${id}.${it}", texts[it]?.get(lang)] }
+            moves.each { move ->
+                lines << ["move.crazypiece.${move.id}", move.Nome]
+                lines << ["move.crazypiece.${move.id}.source", chapter(lang, move)]
+                lines << ["move.crazypiece.${move.id}.description", texts[move.id]?.get(lang)]
+            }
+            def json = lines.collect { "  \"${it[0]}\": \"${it[1].toString().replace('\\', '\\\\').replace('"', '\\"')}\"" }.join(',\n')
+            change(new File(assets, "lang/${lang}.json")) { it.replaceFirst(/"\s*\}\s*$/, java.util.regex.Matcher.quoteReplacement("\",\n${json}\n}\n")) }
+        }
+
+        // ---- effetti provvisori e prove ----
+        def floats = { String color -> (0..2).collect { Integer.parseInt(color.substring(it * 2, it * 2 + 2), 16) / 255f }.collect { String.format(Locale.ROOT, '%.2ff', it) }.join(', ') }
+        def method = { String cue -> def words = cue.split('_'); words[0] + words.drop(1)*.capitalize().join('') }
+        create(new File(dev, "${Id}Recipes.java"), fill('''package crazypiece.dev;
+
+import com.lowdragmc.lowdraglib2.math.HDRColor;
+import com.lowdragmc.photon.client.fx.FX;
+
+/** Gli effetti del @nome@. DA FARE: per ora un lampo per mossa. Forme e misure sono in docs/frutti/@id@.md. */
+final class @Id@Recipes extends FxRecipe {
+    private static final HDRColor MAIN = new HDRColor(@main@, 1f, 1.8f);
+    private static final HDRColor LIGHT = new HDRColor(@light@, 1f, 2f);
+
+    private @Id@Recipes() {}
+
+@recipes@}
+''', [main: floats(hex[0]), light: floats(hex[1]), recipes: cues.collect { cue ->
+            def held = cue[2]
+            """    static FX ${method(cue[1])}() {
+        var r = new ${Id}Recipes();
+        r.pop("flash", r.group("${held || cue[1] == 'body' ? 'body' : 'impact'}"), near(glow(${held ? 'MAIN' : 'LIGHT'})), 0, ${held ? 20 : 8}, 1.5f);
+${held ? "        r.holdSections(${held.Tipo == 'tenuta' ? 5 : held.time}, 20);\n" : ''}        return r.fx;
+    }
+"""
+        }.join('\n')]))
+        change(new File(dev, 'FxAuthor.java')) { text ->
+            imported(before(text, '            if (isWanted(', cues.collect { "            write(${Id}Fx.${it[0]}, ${Id}Recipes::${method(it[1])});\n" }.join('')), "crazypiece.fruit.${id}.${Id}Fx")
+        }
+        change(new File(dev, 'LoadChecks.java')) { text ->
+            def heldCues = cues.findAll { it[2] }.collect { "${Id}Fx.${it[0]}" }
+            if (heldCues) text = text.replaceFirst(/(?s)(HELD = Set\.of\(.*?)\);/) { all, start -> start + ',\n            ' + heldCues.join(', ') + ');' }
+            text = text.replaceFirst(/(Stream\.of\([^)]*)\)\.flatMap/) { all, start -> "${start}, ${Id}Fx.ALL).flatMap" }
+            text = before(text, '        crowd("20 fainted"', "        for (FxCue cue : ${Id}Fx.ALL) one(cue, \"\");\n")
+            imported(text, "crazypiece.fruit.${id}.${Id}Fx")
+        }
+        create(new File(dev, "${Id}Checks.java"), fill('''package crazypiece.dev;
+
+import crazypiece.fruit.DevilFruit;
+
+/** Prove del @nome@, con {@code gradlew runCheck@Id@}. Quelle uguali per ogni frutto sono in {@link FruitChecks}. */
+final class @Id@Checks extends FruitChecks {
+    @Id@Checks() {
+        super(DevilFruit.@ID@, @rogia@);
+    }
+
+    @Override
+    void planMoves() {
+@missing@
+    }
+}
+''', [rogia: rogia, missing: moves.collect { "        missing(\"${it.id}\");" }.join('\n')]))
+        change(new File(dev, 'Checks.java')) { before(it, '            default -> null;', "            case \"${id}\" -> new ${Id}Checks();\n") }
+        change(file('build.gradle')) { before(it, "checkLoad: 'load'", "check${Id}: '${id}', ") }
+
+        stopIfWrong()
+        writes.each { File target, String text ->
+            target.parentFile.mkdirs()
+            target.setText(text, 'UTF-8')
+        }
+        def icon = new File(assets, "textures/item/${data.oggetto}.png")
+        if (!icon.exists()) {
+            def image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB)
+            def color = { int index -> (int) (0xFF000000L | Long.parseLong(hex[index], 16)) }
+            for (x in 0..15) for (y in 0..15) {
+                def away = Math.hypot(x - 7.5, y - 9)
+                if (away <= 6.3) image.setRGB(x, y, color(away > 5.2 ? 2 : x < 7 && y < 8 && (x + y) % 3 == 0 ? 1 : 0))
+            }
+            [[8, 2], [8, 1], [9, 1]].each { image.setRGB(it[0], it[1], (int) 0xFF3E7A2EL) }
+            icon.parentFile.mkdirs()
+            ImageIO.write(image, 'png', icon)
+        }
+        // Le prove aprono il mondo Prova nella propria cartella: si copia quello di un'altra.
+        def world = file("run/check${Id}")
+        def old = ['checkGoro', 'check'].collect { file("run/${it}") }.find { new File(it, 'saves/Prova').exists() }
+        if (!world.exists() && old) copy {
+            from(old) { include 'saves/Prova/**', 'options.txt' }
+            into world
+        }
+
+        def doubtful = moves.findAll { it.Capitolo.contains('?') }*.id
+        println "Scheletro del ${data.nome}: ${moves.size()} mosse, ${cues.size()} effetti, ${writes.size()} file."
+        if (doubtful) println "Capitoli da verificare: ${doubtful.join(', ')}"
+        println "Ora: gradlew runAuthorFx -Pfx=${id}/   poi   gradlew runCheck${Id}"
+        println 'Cerca DA FARE nel codice. L\'icona è provvisoria.'
+    }
+}

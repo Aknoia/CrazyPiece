@@ -1,0 +1,6 @@
+{
+  "type": "crazypiece:treasure",
+  "conditions": [],
+  "least": 500,
+  "most": 20000
+}

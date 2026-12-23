@@ -1,0 +1,1 @@
+{"faction": "pirates", "min_level": 10, "goal": {"type": "defeat", "who": "minecraft:guardian", "count": 4}, "belly": 40000}

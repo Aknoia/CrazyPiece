@@ -1,0 +1,1 @@
+{"faction": "bounty_hunters", "min_rank": "expert", "min_level": 15, "goal": {"type": "defeat", "who": "minecraft:evoker", "count": 2}, "belly": 60000}

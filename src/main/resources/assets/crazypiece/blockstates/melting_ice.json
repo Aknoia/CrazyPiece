@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "kind=sea": { "model": "crazypiece:block/melting_ice" },
+    "kind=solid": { "model": "crazypiece:block/melting_ice" },
+    "kind=frost": { "model": "crazypiece:block/frost" }
+  }
+}

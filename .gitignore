@@ -1,26 +1,12 @@
-# eclipse
-bin
-*.launch
-.settings
-.metadata
+.gradle/
+build/
+run/
+.idea/
+.eclipse/
+bin/
 .classpath
 .project
-
-# idea
-out
-*.ipr
-*.iws
-*.iml
-.idea
-
-# gradle
-build
-.gradle
-
-# other
-eclipse
-run
-libs
-
-# Files from Forge MDK
-forge*changelog.txt
+.settings/
+*.launch
+.metadata/
+logs/
